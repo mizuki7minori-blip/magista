@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-10-29",
-    "ids": [
-      "c1f33eac-0f85-4f0f-8562-1737b5f6b23a",
-      "7b89b7d2-c724-4d5d-9f0b-7d3302ad1168",
-      "8a1a5862-c027-4c15-99a7-1795d0da96da"
-    ],
-    "en": [
-      "Covert Operative",
-      "Agate Assault",
-      "Tough Cookie"
-    ]
-  },
-  {
     "date": "2026-10-30",
     "ids": [
       "9357fc7f-c9d0-4ce2-a6dd-0ff1f24bfc56",
@@ -400,6 +387,19 @@
       "King of the Oathbreakers",
       "Return of the Nightstalkers",
       "Sangrite Backlash"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "ids": [
+      "a4374baa-a846-4b34-afbf-6bb7feb4648c",
+      "902e7d4b-7ab4-40b5-b3a5-c83ef604989a",
+      "afeb9de8-7030-4797-a9c8-5a99de3c410f"
+    ],
+    "en": [
+      "Electric Seaweed",
+      "Primal Boost",
+      "Witness of the Ages"
     ]
   }
 ]
