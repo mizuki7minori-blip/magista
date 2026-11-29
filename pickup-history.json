@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-10-30",
-    "ids": [
-      "9357fc7f-c9d0-4ce2-a6dd-0ff1f24bfc56",
-      "01160cb5-6d83-4317-9522-74083b3a83bb",
-      "eec81460-899d-4b4c-b33c-ce2ca704df17"
-    ],
-    "en": [
-      "Spellscorn Coven // Take It Back",
-      "Eldrazi Confluence",
-      "Crude Bent Blade"
-    ]
-  },
-  {
     "date": "2026-10-31",
     "ids": [
       "34778e85-cd02-40c8-855c-4f4529aa458b",
@@ -400,6 +387,19 @@
       "Electric Seaweed",
       "Primal Boost",
       "Witness of the Ages"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "ids": [
+      "310f141c-7f37-4729-aed6-dd9c09db448d",
+      "4f5ebbb8-f49b-488f-bb85-888aaa918bdd",
+      "118da256-d1ea-44e8-9026-317e49694d29"
+    ],
+    "en": [
+      "Blood Artist",
+      "Gumdrop Poisoner // Tempt with Treats",
+      "Forger's Foundry"
     ]
   }
 ]
