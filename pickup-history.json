@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-01",
-    "ids": [
-      "61ec78da-979c-45cf-8be6-12aa24dc833a",
-      "1e6a24be-8281-41c1-a5ba-b68f0ef1d7b8",
-      "74a1a484-7c35-466a-b097-9aaf6fc2073b"
-    ],
-    "en": [
-      "Seismic Elemental",
-      "Snakeskin Veil",
-      "Thaumaturge's Familiar"
-    ]
-  },
-  {
     "date": "2026-11-02",
     "ids": [
       "8358f65a-7572-430d-b4f0-4fba7a372bd9",
@@ -400,6 +387,19 @@
       "Magmakin Artillerist",
       "Breach the Multiverse",
       "Wreckage Wickerfolk"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "ids": [
+      "e8e88e9a-0097-49ac-8b23-482a3190f21b",
+      "7a0bc265-6b40-48d6-a588-c9624df7d1bc",
+      "1efe485e-6874-4f4c-b981-e10f41670865"
+    ],
+    "en": [
+      "Reckless Imp",
+      "Cruelclaw's Heist",
+      "Kiora, Behemoth Beckoner"
     ]
   }
 ]
