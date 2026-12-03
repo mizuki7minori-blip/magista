@@ -1,31 +1,5 @@
 [
   {
-    "date": "2026-11-02",
-    "ids": [
-      "8358f65a-7572-430d-b4f0-4fba7a372bd9",
-      "c478fb5c-9fde-400d-a2cd-f8c4fa6b957a",
-      "9c8007ac-4b3d-4444-93e9-f583185e5d81"
-    ],
-    "en": [
-      "Akki Underminer",
-      "Trade the Helm",
-      "Blasted Landscape"
-    ]
-  },
-  {
-    "date": "2026-11-03",
-    "ids": [
-      "6e51a0b2-e07f-4c9d-b055-dd1dcd2e29d4",
-      "41ed9b02-5926-4af0-bcee-7f41bbb3fdd6",
-      "e2ea1901-68ac-4afc-adc2-ac6bc7465311"
-    ],
-    "en": [
-      "Skilled Animator",
-      "Sandblast",
-      "Medomai's Prophecy"
-    ]
-  },
-  {
     "date": "2026-11-04",
     "ids": [
       "1be56a3d-a6c0-4b65-ae71-3d90ceefc6c0",
@@ -400,6 +374,19 @@
       "Reckless Imp",
       "Cruelclaw's Heist",
       "Kiora, Behemoth Beckoner"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "ids": [
+      "a4fa2afe-52fc-4ad0-a694-693cb9c88096",
+      "4e0b647a-6e1a-421b-bca9-8d5e346bda80",
+      "8a280ba8-6b7b-46dd-9c2b-6d0027cfff30"
+    ],
+    "en": [
+      "Pardic Dragon",
+      "Unearth",
+      "Fighter Class"
     ]
   }
 ]
