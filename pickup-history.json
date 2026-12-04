@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-04",
-    "ids": [
-      "1be56a3d-a6c0-4b65-ae71-3d90ceefc6c0",
-      "15e5136e-ed15-49a8-b027-e09436673fb4",
-      "9f70b907-586f-4c5d-bb7f-8aadf640ada9"
-    ],
-    "en": [
-      "Sporemound",
-      "Culling Ritual",
-      "Entrancing Lyre"
-    ]
-  },
-  {
     "date": "2026-11-05",
     "ids": [
       "c1a9d60f-a469-48f9-8f1c-3ca5ae86bd64",
@@ -387,6 +374,19 @@
       "Pardic Dragon",
       "Unearth",
       "Fighter Class"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "ids": [
+      "f91407fe-3c3b-4ffc-81de-cb8c5b0fe526",
+      "bfa21cbc-8a04-4456-bf02-bae6b514d50a",
+      "7c1eb874-97f3-463f-bf4e-4d82dcc16e69"
+    ],
+    "en": [
+      "Chisei, Heart of Oceans",
+      "Exile into Darkness",
+      "Case of the Burning Masks"
     ]
   }
 ]
