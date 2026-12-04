@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T21:10:42.356794+00:00",
+  "updated_at": "2026-12-04T10:48:10.559748+00:00",
   "basket": {
     "version": 1,
     "created_at": "2026-10-09T01:52:41.222637+00:00",
@@ -742,7 +742,7 @@
   },
   "latest": {
     "date": "2026-12-04",
-    "observed_at": "2026-12-03T21:10:42.356794+00:00",
+    "observed_at": "2026-12-04T10:48:10.559748+00:00",
     "fx": {
       "usd_jpy": 160.35,
       "date": "2026-12-03",
@@ -824,7 +824,7 @@
       },
       {
         "id": "e056b55f-82ed-4fe0-ab0c-bb20fa4a218a",
-        "usd": 7.57,
+        "usd": 7.63,
         "jp_sale": null,
         "jp_buy": null
       },
@@ -836,7 +836,7 @@
       },
       {
         "id": "6da63cc5-4624-4491-abd9-9b600c3fefe2",
-        "usd": 8.73,
+        "usd": 8.69,
         "jp_sale": null,
         "jp_buy": null
       },
@@ -854,13 +854,13 @@
       },
       {
         "id": "8b4e2642-3c87-4708-b9b4-2e7f7359ac7d",
-        "usd": 8.25,
+        "usd": 8.18,
         "jp_sale": null,
         "jp_buy": null
       },
       {
         "id": "6cdd2a74-63b3-4ff2-9c5a-a85dee63c3c9",
-        "usd": 6.38,
+        "usd": 6.33,
         "jp_sale": null,
         "jp_buy": null
       },
@@ -896,7 +896,7 @@
       },
       {
         "id": "32fd8b7c-baf3-4d3d-be6f-044a917b11a0",
-        "usd": 52.69,
+        "usd": 52.19,
         "jp_sale": null,
         "jp_buy": null
       },
@@ -914,7 +914,7 @@
       },
       {
         "id": "e2a27742-08c1-4153-af7f-25a7a98f585e",
-        "usd": 3.6,
+        "usd": 3.71,
         "jp_sale": null,
         "jp_buy": null
       },
@@ -932,19 +932,19 @@
       },
       {
         "id": "dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe",
-        "usd": 38.12,
+        "usd": 38.22,
         "jp_sale": null,
         "jp_buy": null
       },
       {
         "id": "861b5889-0183-4bee-afeb-a4b2aa700a8e",
-        "usd": 60.32,
+        "usd": 59.77,
         "jp_sale": null,
         "jp_buy": null
       },
       {
         "id": "83d0b761-d694-4232-9f40-5bd8c82a05f1",
-        "usd": 11.99,
+        "usd": 11.98,
         "jp_sale": null,
         "jp_buy": null
       },
@@ -980,13 +980,13 @@
       },
       {
         "id": "7d4b1d44-126e-4987-9a9f-f0f9627a09cb",
-        "usd": 1.26,
+        "usd": 0.93,
         "jp_sale": null,
         "jp_buy": null
       },
       {
         "id": "c1aac0f5-1d01-4673-b8d3-878d9a1d423c",
-        "usd": 0.6,
+        "usd": 0.61,
         "jp_sale": null,
         "jp_buy": null
       },
@@ -1016,7 +1016,7 @@
       },
       {
         "id": "492c2f9a-51e7-4e0f-9899-23bf43ea988b",
-        "usd": 8.89,
+        "usd": 8.83,
         "jp_sale": null,
         "jp_buy": null
       },
@@ -1052,13 +1052,13 @@
       },
       {
         "id": "6ec6a910-f6d0-4225-8b55-d329dc788c64",
-        "usd": 2.66,
+        "usd": 2.63,
         "jp_sale": null,
         "jp_buy": null
       },
       {
         "id": "7afc4a15-5ff8-457a-aa62-803b2d78d912",
-        "usd": 2.69,
+        "usd": 2.84,
         "jp_sale": null,
         "jp_buy": null
       },
@@ -1070,7 +1070,7 @@
       },
       {
         "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8",
-        "usd": 0.26,
+        "usd": 0.27,
         "jp_sale": null,
         "jp_buy": null
       },
@@ -1088,7 +1088,7 @@
       },
       {
         "id": "99bf792f-963e-4509-8d3c-7db129c6a77f",
-        "usd": 5.37,
+        "usd": 5.27,
         "jp_sale": null,
         "jp_buy": null
       },
@@ -1112,7 +1112,7 @@
       },
       {
         "id": "c3f9b454-97e9-4c77-b37a-e974221ae385",
-        "usd": 1.68,
+        "usd": 1.69,
         "jp_sale": null,
         "jp_buy": null
       },
@@ -1459,7 +1459,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 116.7903,
+          "index": 116.3372,
           "coverage": 62,
           "total": 62
         }
@@ -1797,7 +1797,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 118.3177,
+          "index": 117.8586,
           "coverage": 62,
           "total": 62
         }
@@ -2813,7 +2813,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 103.1666,
+          "index": 103.0897,
           "coverage": 25,
           "total": 25
         }
@@ -3151,7 +3151,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 104.5158,
+          "index": 104.4379,
           "coverage": 25,
           "total": 25
         }
@@ -4167,7 +4167,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 112.2566,
+          "index": 112.3427,
           "coverage": 25,
           "total": 25
         }
@@ -4505,7 +4505,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 113.7247,
+          "index": 113.812,
           "coverage": 25,
           "total": 25
         }
@@ -5521,7 +5521,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 128.1092,
+          "index": 126.7746,
           "coverage": 25,
           "total": 25
         }
@@ -5859,7 +5859,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 129.7847,
+          "index": 128.4326,
           "coverage": 25,
           "total": 25
         }
@@ -6875,7 +6875,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 130.6195,
+          "index": 129.6608,
           "coverage": 25,
           "total": 25
         }
@@ -7213,7 +7213,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 132.3278,
+          "index": 131.3565,
           "coverage": 25,
           "total": 25
         }
@@ -8229,7 +8229,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 132.4531,
+          "index": 131.3653,
           "coverage": 25,
           "total": 25
         }
@@ -8567,7 +8567,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 134.1853,
+          "index": 133.0833,
           "coverage": 25,
           "total": 25
         }
@@ -9583,7 +9583,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 132.4531,
+          "index": 131.3653,
           "coverage": 25,
           "total": 25
         }
@@ -9921,7 +9921,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 134.1853,
+          "index": 133.0833,
           "coverage": 25,
           "total": 25
         }
@@ -10937,7 +10937,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 126.9031,
+          "index": 127.1816,
           "coverage": 25,
           "total": 25
         }
@@ -11275,7 +11275,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 128.5627,
+          "index": 128.8449,
           "coverage": 25,
           "total": 25
         }
@@ -12291,7 +12291,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 96.9707,
+          "index": 96.4809,
           "coverage": 2,
           "total": 2
         }
@@ -12629,7 +12629,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 98.2389,
+          "index": 97.7426,
           "coverage": 2,
           "total": 2
         }
@@ -16353,7 +16353,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 91.0979,
+          "index": 91.0253,
           "coverage": 5,
           "total": 5
         }
@@ -16691,7 +16691,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 92.2893,
+          "index": 92.2157,
           "coverage": 5,
           "total": 5
         }
@@ -17707,7 +17707,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 98.4921,
+          "index": 100.0578,
           "coverage": 2,
           "total": 2
         }
@@ -18045,7 +18045,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 99.7802,
+          "index": 101.3664,
           "coverage": 2,
           "total": 2
         }
@@ -19061,7 +19061,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 88.094,
+          "index": 87.9745,
           "coverage": 5,
           "total": 5
         }
@@ -19399,7 +19399,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 89.2461,
+          "index": 89.1251,
           "coverage": 5,
           "total": 5
         }
@@ -25831,7 +25831,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 98.9582,
+          "index": 98.4771,
           "coverage": 2,
           "total": 2
         }
@@ -26169,7 +26169,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 100.2523,
+          "index": 99.765,
           "coverage": 2,
           "total": 2
         }
@@ -28539,7 +28539,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 127.4791,
+          "index": 125.6437,
           "coverage": 17,
           "total": 17
         }
@@ -28877,7 +28877,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 129.1463,
+          "index": 127.2869,
           "coverage": 17,
           "total": 17
         }
@@ -29893,7 +29893,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 97.3442,
+          "index": 97.5996,
           "coverage": 1,
           "total": 1
         }
@@ -30231,7 +30231,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 98.6173,
+          "index": 98.876,
           "coverage": 1,
           "total": 1
         }
@@ -31247,7 +31247,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 109.5322,
+          "index": 110.1886,
           "coverage": 4,
           "total": 4
         }
@@ -31585,7 +31585,7 @@
         },
         {
           "date": "2026-12-04",
-          "index": 110.9647,
+          "index": 111.6296,
           "coverage": 4,
           "total": 4
         }
@@ -57453,7 +57453,7 @@
     },
     {
       "date": "2026-12-04",
-      "observed_at": "2026-12-03T21:10:42.356794+00:00",
+      "observed_at": "2026-12-04T10:48:10.559748+00:00",
       "fx": {
         "usd_jpy": 160.35,
         "date": "2026-12-03",
@@ -57535,7 +57535,7 @@
         },
         {
           "id": "e056b55f-82ed-4fe0-ab0c-bb20fa4a218a",
-          "usd": 7.57,
+          "usd": 7.63,
           "jp_sale": null,
           "jp_buy": null
         },
@@ -57547,7 +57547,7 @@
         },
         {
           "id": "6da63cc5-4624-4491-abd9-9b600c3fefe2",
-          "usd": 8.73,
+          "usd": 8.69,
           "jp_sale": null,
           "jp_buy": null
         },
@@ -57565,13 +57565,13 @@
         },
         {
           "id": "8b4e2642-3c87-4708-b9b4-2e7f7359ac7d",
-          "usd": 8.25,
+          "usd": 8.18,
           "jp_sale": null,
           "jp_buy": null
         },
         {
           "id": "6cdd2a74-63b3-4ff2-9c5a-a85dee63c3c9",
-          "usd": 6.38,
+          "usd": 6.33,
           "jp_sale": null,
           "jp_buy": null
         },
@@ -57607,7 +57607,7 @@
         },
         {
           "id": "32fd8b7c-baf3-4d3d-be6f-044a917b11a0",
-          "usd": 52.69,
+          "usd": 52.19,
           "jp_sale": null,
           "jp_buy": null
         },
@@ -57625,7 +57625,7 @@
         },
         {
           "id": "e2a27742-08c1-4153-af7f-25a7a98f585e",
-          "usd": 3.6,
+          "usd": 3.71,
           "jp_sale": null,
           "jp_buy": null
         },
@@ -57643,19 +57643,19 @@
         },
         {
           "id": "dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe",
-          "usd": 38.12,
+          "usd": 38.22,
           "jp_sale": null,
           "jp_buy": null
         },
         {
           "id": "861b5889-0183-4bee-afeb-a4b2aa700a8e",
-          "usd": 60.32,
+          "usd": 59.77,
           "jp_sale": null,
           "jp_buy": null
         },
         {
           "id": "83d0b761-d694-4232-9f40-5bd8c82a05f1",
-          "usd": 11.99,
+          "usd": 11.98,
           "jp_sale": null,
           "jp_buy": null
         },
@@ -57691,13 +57691,13 @@
         },
         {
           "id": "7d4b1d44-126e-4987-9a9f-f0f9627a09cb",
-          "usd": 1.26,
+          "usd": 0.93,
           "jp_sale": null,
           "jp_buy": null
         },
         {
           "id": "c1aac0f5-1d01-4673-b8d3-878d9a1d423c",
-          "usd": 0.6,
+          "usd": 0.61,
           "jp_sale": null,
           "jp_buy": null
         },
@@ -57727,7 +57727,7 @@
         },
         {
           "id": "492c2f9a-51e7-4e0f-9899-23bf43ea988b",
-          "usd": 8.89,
+          "usd": 8.83,
           "jp_sale": null,
           "jp_buy": null
         },
@@ -57763,13 +57763,13 @@
         },
         {
           "id": "6ec6a910-f6d0-4225-8b55-d329dc788c64",
-          "usd": 2.66,
+          "usd": 2.63,
           "jp_sale": null,
           "jp_buy": null
         },
         {
           "id": "7afc4a15-5ff8-457a-aa62-803b2d78d912",
-          "usd": 2.69,
+          "usd": 2.84,
           "jp_sale": null,
           "jp_buy": null
         },
@@ -57781,7 +57781,7 @@
         },
         {
           "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8",
-          "usd": 0.26,
+          "usd": 0.27,
           "jp_sale": null,
           "jp_buy": null
         },
@@ -57799,7 +57799,7 @@
         },
         {
           "id": "99bf792f-963e-4509-8d3c-7db129c6a77f",
-          "usd": 5.37,
+          "usd": 5.27,
           "jp_sale": null,
           "jp_buy": null
         },
@@ -57823,7 +57823,7 @@
         },
         {
           "id": "c3f9b454-97e9-4c77-b37a-e974221ae385",
-          "usd": 1.68,
+          "usd": 1.69,
           "jp_sale": null,
           "jp_buy": null
         },
