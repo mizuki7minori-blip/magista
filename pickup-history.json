@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-06",
-    "ids": [
-      "13e8d063-eece-4f38-83f6-02403130defa",
-      "59b2a90e-542f-4fb0-b290-ac79dc2892a4",
-      "11ceb2db-021e-422d-976e-7bfe3b67a8aa"
-    ],
-    "en": [
-      "Brazen Freebooter",
-      "Stitch in Time",
-      "Foraging Wickermaw"
-    ]
-  },
-  {
     "date": "2026-11-07",
     "ids": [
       "b7894010-fdba-498e-97de-22bd70332439",
@@ -387,6 +374,19 @@
       "Parasitic Strix",
       "Live Long and Prosper",
       "Iroas, God of Victory"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "ids": [
+      "4f429b99-6aca-409f-9d2e-5743d81f1f22",
+      "ffd666c7-a8ca-4467-8733-878efb127268",
+      "57276db8-9d8d-4587-ae88-dfdc44343f17"
+    ],
+    "en": [
+      "Tomb of Horrors Adventurer",
+      "Hazardous Blast",
+      "The Fire Crystal"
     ]
   }
 ]
