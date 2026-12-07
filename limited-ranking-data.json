@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:33:18.182862Z",
+  "generatedAt": "2026-12-07T11:45:10.720647Z",
   "source": "17Lands PremierDraft",
   "sets": {
     "trk": {
@@ -8,1907 +8,1907 @@
       "ranking": [
         {
           "name": "U.S.S. Enterprise-A, Free Spirit",
-          "wr": 68.2,
-          "games": 3219
+          "wr": 68.3,
+          "games": 3317
         },
         {
           "name": "U.S.S. Discovery, at Black Alert",
-          "wr": 66.6,
-          "games": 7291
+          "wr": 66.5,
+          "games": 7535
         },
         {
           "name": "Excalbian Gamemaster",
-          "wr": 66.1,
-          "games": 3659
+          "wr": 66.2,
+          "games": 3763
         },
         {
           "name": "Captain Jonathan Archer",
-          "wr": 64.9,
-          "games": 7660
+          "wr": 65.0,
+          "games": 7855
         },
         {
           "name": "Bristly Bill, Spine Sower",
-          "wr": 64.5,
-          "games": 676
+          "wr": 64.9,
+          "games": 721
         },
         {
           "name": "Prosper, Tome-Bound",
-          "wr": 64.2,
-          "games": 567
+          "wr": 64.1,
+          "games": 590
         },
         {
-          "name": "Captain Jean-Luc Picard",
+          "name": "Sheoldred, the Apocalypse",
           "wr": 63.4,
-          "games": 3149
+          "games": 670
         },
         {
           "name": "The Wrath of Khan",
           "wr": 63.3,
-          "games": 7662
+          "games": 7899
+        },
+        {
+          "name": "Jadzia Dax, Living Legacy",
+          "wr": 63.3,
+          "games": 3515
+        },
+        {
+          "name": "Captain Jean-Luc Picard",
+          "wr": 63.3,
+          "games": 3275
         },
         {
           "name": "Holo-Engineer",
           "wr": 63.1,
-          "games": 7627
+          "games": 7822
         },
         {
           "name": "Georgiou, Terran Emperor",
           "wr": 63.1,
-          "games": 2975
-        },
-        {
-          "name": "Jadzia Dax, Living Legacy",
-          "wr": 63.0,
-          "games": 3399
+          "games": 3071
         },
         {
           "name": "The Destruction of Praxis",
           "wr": 62.9,
-          "games": 6717
-        },
-        {
-          "name": "Sheoldred, the Apocalypse",
-          "wr": 62.5,
-          "games": 629
-        },
-        {
-          "name": "Captain James T. Kirk",
-          "wr": 62.0,
-          "games": 3437
+          "games": 6943
         },
         {
           "name": "Captain Kathryn Janeway",
           "wr": 61.9,
-          "games": 3157
+          "games": 3255
+        },
+        {
+          "name": "Captain James T. Kirk",
+          "wr": 61.8,
+          "games": 3536
         },
         {
           "name": "Nog, Ambitious Cadet",
-          "wr": 61.6,
-          "games": 7229
+          "wr": 61.5,
+          "games": 7449
         },
         {
           "name": "Decree of Pain",
-          "wr": 61.6,
-          "games": 500
+          "wr": 61.3,
+          "games": 511
         },
         {
           "name": "Hologram Stalker",
-          "wr": 61.3,
-          "games": 24125
+          "wr": 61.2,
+          "games": 24847
         },
         {
           "name": "Primary Unimatrix Adjunct",
-          "wr": 61.3,
-          "games": 4609
+          "wr": 61.2,
+          "games": 4768
         },
         {
           "name": "Will Riker, First in the Field",
           "wr": 61.1,
-          "games": 7267
+          "games": 7464
+        },
+        {
+          "name": "The Duras Sisters",
+          "wr": 61.0,
+          "games": 21427
         },
         {
           "name": "Armus, Skin of Evil",
           "wr": 61.0,
-          "games": 6905
-        },
-        {
-          "name": "The Duras Sisters",
-          "wr": 60.9,
-          "games": 20834
-        },
-        {
-          "name": "Munitions Enthusiast",
-          "wr": 60.8,
-          "games": 21940
+          "games": 7078
         },
         {
           "name": "Transporter Malfunction",
-          "wr": 60.8,
-          "games": 21045
+          "wr": 60.9,
+          "games": 21630
+        },
+        {
+          "name": "Munitions Enthusiast",
+          "wr": 60.7,
+          "games": 22614
         },
         {
           "name": "Cloak and Phaser",
           "wr": 60.3,
-          "games": 23705
-        },
-        {
-          "name": "Rishkar, Peema Renegade",
-          "wr": 60.3,
-          "games": 579
-        },
-        {
-          "name": "Tatyova, Benthic Druid",
-          "wr": 60.3,
-          "games": 501
+          "games": 24497
         },
         {
           "name": "Khan, Despot by Design",
           "wr": 60.2,
-          "games": 21118
-        },
-        {
-          "name": "The Traveler",
-          "wr": 60.2,
-          "games": 18403
-        },
-        {
-          "name": "Salt Vampire",
-          "wr": 60.2,
-          "games": 6250
+          "games": 21813
         },
         {
           "name": "Seven of Nine, Unassimilated",
+          "wr": 60.2,
+          "games": 3591
+        },
+        {
+          "name": "The Traveler",
           "wr": 60.1,
-          "games": 3493
+          "games": 19000
+        },
+        {
+          "name": "Salt Vampire",
+          "wr": 60.1,
+          "games": 6424
         },
         {
           "name": "Borg Cube",
           "wr": 60.1,
-          "games": 2850
+          "games": 2947
+        },
+        {
+          "name": "Rishkar, Peema Renegade",
+          "wr": 60.1,
+          "games": 606
         },
         {
           "name": "Captain Pike, Fullness of Time",
           "wr": 59.9,
-          "games": 7282
+          "games": 7501
+        },
+        {
+          "name": "Tatyova, Benthic Druid",
+          "wr": 59.9,
+          "games": 526
         },
         {
           "name": "Spock, Always Your Friend",
-          "wr": 59.7,
-          "games": 14456
+          "wr": 59.8,
+          "games": 14960
         },
         {
           "name": "General Chang, Cold Warrior",
-          "wr": 59.7,
-          "games": 4199
+          "wr": 59.8,
+          "games": 4329
         },
         {
           "name": "Q, Stacking the Deck",
-          "wr": 59.7,
-          "games": 3391
-        },
-        {
-          "name": "Khaaaaaaaaaaaannn!",
-          "wr": 59.6,
-          "games": 21326
+          "wr": 59.8,
+          "games": 3494
         },
         {
           "name": "Torbran, Thane of Red Fell",
           "wr": 59.6,
-          "games": 513
+          "games": 530
         },
         {
-          "name": "Subcommander T'Pol",
+          "name": "Khaaaaaaaaaaaannn!",
           "wr": 59.5,
-          "games": 6374
+          "games": 21946
         },
         {
           "name": "Antagonist Incorporator",
-          "wr": 59.4,
-          "games": 4833
+          "wr": 59.5,
+          "games": 4933
         },
         {
           "name": "Q Continuum",
+          "wr": 59.4,
+          "games": 6796
+        },
+        {
+          "name": "Subcommander T'Pol",
           "wr": 59.3,
-          "games": 6584
+          "games": 6625
         },
         {
           "name": "Crystalline Entity",
           "wr": 59.2,
-          "games": 2365
-        },
-        {
-          "name": "L'Rell, Fierce Visionary",
-          "wr": 59.1,
-          "games": 13605
+          "games": 2448
         },
         {
           "name": "Storied Veteran",
           "wr": 59.0,
-          "games": 13579
+          "games": 13976
         },
         {
-          "name": "Common Goal",
+          "name": "Vash, Freelance Archaeologist",
           "wr": 58.9,
-          "games": 56184
+          "games": 19313
         },
         {
           "name": "D'Ghor Bloodletter",
           "wr": 58.9,
-          "games": 17267
+          "games": 17839
         },
         {
-          "name": "Vash, Freelance Archaeologist",
-          "wr": 58.8,
-          "games": 18665
+          "name": "L'Rell, Fierce Visionary",
+          "wr": 58.9,
+          "games": 13979
         },
         {
           "name": "Dr. Leonard \"Bones\" McCoy",
+          "wr": 58.9,
+          "games": 6964
+        },
+        {
+          "name": "Common Goal",
           "wr": 58.8,
-          "games": 6756
+          "games": 57966
         },
         {
           "name": "Ensign Pavel Chekov",
           "wr": 58.6,
-          "games": 18283
+          "games": 18997
         },
         {
           "name": "Blastoneuron",
           "wr": 58.6,
-          "games": 16517
-        },
-        {
-          "name": "Tasha Yar, Out of Time",
-          "wr": 58.6,
-          "games": 6698
-        },
-        {
-          "name": "Temporal Conqueror",
-          "wr": 58.5,
-          "games": 55698
+          "games": 17035
         },
         {
           "name": "Amok Time",
           "wr": 58.5,
-          "games": 19315
+          "games": 19991
         },
         {
           "name": "Dal R'El, Augment Orphan",
           "wr": 58.5,
-          "games": 14248
+          "games": 14695
         },
         {
-          "name": "Cantankerous Captain",
-          "wr": 58.3,
-          "games": 51272
+          "name": "Tasha Yar, Out of Time",
+          "wr": 58.5,
+          "games": 6907
+        },
+        {
+          "name": "Temporal Conqueror",
+          "wr": 58.4,
+          "games": 57391
         },
         {
           "name": "David and Carol Marcus, Creators",
           "wr": 58.3,
-          "games": 18837
+          "games": 19436
         },
         {
-          "name": "Hologram Janeway",
+          "name": "MACO Strike Team",
           "wr": 58.3,
-          "games": 13721
+          "games": 6360
         },
         {
-          "name": "Ertai Resurrected",
-          "wr": 58.3,
-          "games": 539
-        },
-        {
-          "name": "Xenobotanist",
+          "name": "Cantankerous Captain",
           "wr": 58.2,
-          "games": 52929
+          "games": 52889
         },
         {
           "name": "Sylvia Tilly, Joy of Discovery",
           "wr": 58.2,
-          "games": 19334
+          "games": 19932
+        },
+        {
+          "name": "Hologram Janeway",
+          "wr": 58.2,
+          "games": 14173
+        },
+        {
+          "name": "U.S.S. Enterprise-D, Galaxy-Class",
+          "wr": 58.2,
+          "games": 6911
         }
       ],
       "archetypes": [
         {
           "code": "BR",
           "name": "黒赤（ラクドス）",
-          "wins": 23975,
-          "games": 41278,
-          "wr": 58.1
+          "wins": 24594,
+          "games": 42367,
+          "wr": 58.0
         },
         {
           "code": "RG",
           "name": "赤緑（グルール）",
-          "wins": 17702,
-          "games": 30667,
+          "wins": 18211,
+          "games": 31582,
           "wr": 57.7
         },
         {
           "code": "RW",
           "name": "赤白（ボロス）",
-          "wins": 12637,
-          "games": 22292,
+          "wins": 13105,
+          "games": 23096,
           "wr": 56.7
         },
         {
           "code": "BG",
           "name": "黒緑（ゴルガリ）",
-          "wins": 10201,
-          "games": 18051,
-          "wr": 56.5
+          "wins": 10613,
+          "games": 18759,
+          "wr": 56.6
         },
         {
           "code": "UR",
           "name": "青赤（イゼット）",
-          "wins": 9178,
-          "games": 16355,
-          "wr": 56.1
+          "wins": 9384,
+          "games": 16760,
+          "wr": 56.0
         },
         {
           "code": "GU",
           "name": "緑青（シミック）",
-          "wins": 15451,
-          "games": 27815,
+          "wins": 16004,
+          "games": 28840,
           "wr": 55.5
         },
         {
           "code": "WU",
           "name": "白青（アゾリウス）",
-          "wins": 5093,
-          "games": 9324,
-          "wr": 54.6
+          "wins": 5191,
+          "games": 9537,
+          "wr": 54.4
         },
         {
           "code": "WB",
           "name": "白黒（オルゾフ）",
-          "wins": 14008,
-          "games": 25853,
+          "wins": 14445,
+          "games": 26628,
           "wr": 54.2
         },
         {
           "code": "GW",
           "name": "緑白（セレズニア）",
-          "wins": 5646,
-          "games": 10566,
-          "wr": 53.4
+          "wins": 5801,
+          "games": 10853,
+          "wr": 53.5
         },
         {
           "code": "UB",
           "name": "青黒（ディミーア）",
-          "wins": 6216,
-          "games": 12448,
-          "wr": 49.9
+          "wins": 6358,
+          "games": 12713,
+          "wr": 50.0
         }
       ],
-      "updatedAt": "2026-12-06T10:32:59.166457Z",
-      "archetypesUpdatedAt": "2026-12-06T10:33:18.182862Z",
+      "updatedAt": "2026-12-07T11:44:51.295565Z",
+      "archetypesUpdatedAt": "2026-12-07T11:45:10.720647Z",
       "archetypeCards": {
         "WU": [
           {
-            "name": "Khaaaaaaaaaaaannn!",
-            "wr": 63.0,
-            "games": 579
-          },
-          {
             "name": "Transporter Malfunction",
-            "wr": 62.8,
-            "games": 680
-          },
-          {
-            "name": "Munitions Enthusiast",
-            "wr": 62.6,
-            "games": 605
-          },
-          {
-            "name": "Hologram Stalker",
-            "wr": 61.5,
-            "games": 714
-          },
-          {
-            "name": "Temporal Anomaly",
-            "wr": 61.1,
-            "games": 532
-          },
-          {
-            "name": "The Traveler",
-            "wr": 61.0,
-            "games": 661
-          },
-          {
-            "name": "Vash, Freelance Archaeologist",
-            "wr": 61.0,
-            "games": 636
-          },
-          {
-            "name": "Fugitive Listener",
-            "wr": 60.4,
-            "games": 1364
-          },
-          {
-            "name": "Amok Time",
-            "wr": 60.4,
-            "games": 647
-          },
-          {
-            "name": "The Duras Sisters",
-            "wr": 60.0,
-            "games": 608
-          },
-          {
-            "name": "Plasma Cascade",
-            "wr": 59.9,
-            "games": 1488
-          },
-          {
-            "name": "Ensign Pavel Chekov",
-            "wr": 59.8,
-            "games": 709
-          },
-          {
-            "name": "Common Goal",
-            "wr": 59.7,
-            "games": 1831
-          },
-          {
-            "name": "D'Ghor Bloodletter",
-            "wr": 59.7,
-            "games": 553
-          },
-          {
-            "name": "Cloak and Phaser",
-            "wr": 59.4,
-            "games": 675
-          },
-          {
-            "name": "Temporal Conqueror",
-            "wr": 59.3,
-            "games": 1915
-          },
-          {
-            "name": "Consider the Prime Directive",
-            "wr": 59.3,
-            "games": 918
-          },
-          {
-            "name": "Guidance Failure",
-            "wr": 58.9,
-            "games": 849
-          },
-          {
-            "name": "Open Communications",
-            "wr": 58.5,
-            "games": 825
-          },
-          {
-            "name": "Make It So",
-            "wr": 58.4,
-            "games": 1086
-          },
-          {
-            "name": "Khan, Despot by Design",
-            "wr": 58.2,
-            "games": 655
-          },
-          {
-            "name": "Daniels, Temporal Agent",
-            "wr": 58.2,
-            "games": 567
-          },
-          {
-            "name": "Interstellar Effigy",
-            "wr": 58.1,
-            "games": 1513
-          },
-          {
-            "name": "Cha'DIch Investigator",
-            "wr": 58.1,
-            "games": 683
-          },
-          {
-            "name": "Perils of the Past",
-            "wr": 58.0,
-            "games": 830
-          },
-          {
-            "name": "Malfunctioning Holodeck",
-            "wr": 57.9,
-            "games": 1281
-          },
-          {
-            "name": "Xenobotanist",
-            "wr": 57.8,
-            "games": 1707
-          },
-          {
-            "name": "Planetary Patrol",
-            "wr": 57.8,
-            "games": 1370
-          },
-          {
-            "name": "Boarding Action",
-            "wr": 57.7,
-            "games": 1345
+            "wr": 63.6,
+            "games": 585
           },
           {
             "name": "Romulus",
-            "wr": 57.6,
-            "games": 622
+            "wr": 62.5,
+            "games": 688
+          },
+          {
+            "name": "Spock, Always Your Friend",
+            "wr": 62.3,
+            "games": 504
+          },
+          {
+            "name": "The Duras Sisters",
+            "wr": 62.1,
+            "games": 593
+          },
+          {
+            "name": "Vash, Freelance Archaeologist",
+            "wr": 60.3,
+            "games": 648
+          },
+          {
+            "name": "D'Ghor Bloodletter",
+            "wr": 60.3,
+            "games": 572
+          },
+          {
+            "name": "Cloak and Phaser",
+            "wr": 60.2,
+            "games": 792
+          },
+          {
+            "name": "Rogue Artificial Intelligence",
+            "wr": 59.6,
+            "games": 758
+          },
+          {
+            "name": "Blastoneuron",
+            "wr": 59.1,
+            "games": 518
+          },
+          {
+            "name": "Hologram Stalker",
+            "wr": 59.0,
+            "games": 722
+          },
+          {
+            "name": "Interstellar Effigy",
+            "wr": 58.9,
+            "games": 1549
+          },
+          {
+            "name": "Ensign Pavel Chekov",
+            "wr": 58.7,
+            "games": 714
+          },
+          {
+            "name": "Earth, Sector 001",
+            "wr": 58.6,
+            "games": 804
+          },
+          {
+            "name": "Khan, Despot by Design",
+            "wr": 58.6,
+            "games": 695
+          },
+          {
+            "name": "Moopsy",
+            "wr": 58.5,
+            "games": 1599
+          },
+          {
+            "name": "Oberth-Class Starship",
+            "wr": 58.5,
+            "games": 812
+          },
+          {
+            "name": "Common Goal",
+            "wr": 58.1,
+            "games": 1782
+          },
+          {
+            "name": "Reckless Impulse",
+            "wr": 58.0,
+            "games": 519
+          },
+          {
+            "name": "Munitions Enthusiast",
+            "wr": 57.9,
+            "games": 674
+          },
+          {
+            "name": "Cha'DIch Investigator",
+            "wr": 57.7,
+            "games": 693
+          },
+          {
+            "name": "Fugitive Listener",
+            "wr": 57.5,
+            "games": 1369
+          },
+          {
+            "name": "Pattern Buffer Preservation",
+            "wr": 57.5,
+            "games": 1256
+          },
+          {
+            "name": "Ferenginar",
+            "wr": 57.4,
+            "games": 784
+          },
+          {
+            "name": "Khaaaaaaaaaaaannn!",
+            "wr": 57.4,
+            "games": 620
+          },
+          {
+            "name": "David and Carol Marcus, Creators",
+            "wr": 57.4,
+            "games": 599
+          },
+          {
+            "name": "Amok Time",
+            "wr": 57.2,
+            "games": 676
+          },
+          {
+            "name": "Planetary Patrol",
+            "wr": 57.1,
+            "games": 1472
+          },
+          {
+            "name": "Orion",
+            "wr": 57.1,
+            "games": 820
+          },
+          {
+            "name": "He's Dead, Jim",
+            "wr": 57.0,
+            "games": 1446
+          },
+          {
+            "name": "Guidance Failure",
+            "wr": 57.0,
+            "games": 937
           }
         ],
         "UB": [
           {
-            "name": "Khaaaaaaaaaaaannn!",
-            "wr": 63.0,
-            "games": 579
-          },
-          {
             "name": "Transporter Malfunction",
-            "wr": 62.8,
-            "games": 680
-          },
-          {
-            "name": "Munitions Enthusiast",
-            "wr": 62.6,
-            "games": 605
-          },
-          {
-            "name": "Hologram Stalker",
-            "wr": 61.5,
-            "games": 714
-          },
-          {
-            "name": "Temporal Anomaly",
-            "wr": 61.1,
-            "games": 532
-          },
-          {
-            "name": "The Traveler",
-            "wr": 61.0,
-            "games": 661
-          },
-          {
-            "name": "Vash, Freelance Archaeologist",
-            "wr": 61.0,
-            "games": 636
-          },
-          {
-            "name": "Fugitive Listener",
-            "wr": 60.4,
-            "games": 1364
-          },
-          {
-            "name": "Amok Time",
-            "wr": 60.4,
-            "games": 647
-          },
-          {
-            "name": "The Duras Sisters",
-            "wr": 60.0,
-            "games": 608
-          },
-          {
-            "name": "Plasma Cascade",
-            "wr": 59.9,
-            "games": 1488
-          },
-          {
-            "name": "Ensign Pavel Chekov",
-            "wr": 59.8,
-            "games": 709
-          },
-          {
-            "name": "Common Goal",
-            "wr": 59.7,
-            "games": 1831
-          },
-          {
-            "name": "D'Ghor Bloodletter",
-            "wr": 59.7,
-            "games": 553
-          },
-          {
-            "name": "Cloak and Phaser",
-            "wr": 59.4,
-            "games": 675
-          },
-          {
-            "name": "Temporal Conqueror",
-            "wr": 59.3,
-            "games": 1915
-          },
-          {
-            "name": "Consider the Prime Directive",
-            "wr": 59.3,
-            "games": 918
-          },
-          {
-            "name": "Guidance Failure",
-            "wr": 58.9,
-            "games": 849
-          },
-          {
-            "name": "Open Communications",
-            "wr": 58.5,
-            "games": 825
-          },
-          {
-            "name": "Make It So",
-            "wr": 58.4,
-            "games": 1086
-          },
-          {
-            "name": "Khan, Despot by Design",
-            "wr": 58.2,
-            "games": 655
-          },
-          {
-            "name": "Daniels, Temporal Agent",
-            "wr": 58.2,
-            "games": 567
-          },
-          {
-            "name": "Interstellar Effigy",
-            "wr": 58.1,
-            "games": 1513
-          },
-          {
-            "name": "Cha'DIch Investigator",
-            "wr": 58.1,
-            "games": 683
-          },
-          {
-            "name": "Perils of the Past",
-            "wr": 58.0,
-            "games": 830
-          },
-          {
-            "name": "Malfunctioning Holodeck",
-            "wr": 57.9,
-            "games": 1281
-          },
-          {
-            "name": "Xenobotanist",
-            "wr": 57.8,
-            "games": 1707
-          },
-          {
-            "name": "Planetary Patrol",
-            "wr": 57.8,
-            "games": 1370
-          },
-          {
-            "name": "Boarding Action",
-            "wr": 57.7,
-            "games": 1345
+            "wr": 63.6,
+            "games": 585
           },
           {
             "name": "Romulus",
-            "wr": 57.6,
-            "games": 622
+            "wr": 62.5,
+            "games": 688
+          },
+          {
+            "name": "Spock, Always Your Friend",
+            "wr": 62.3,
+            "games": 504
+          },
+          {
+            "name": "The Duras Sisters",
+            "wr": 62.1,
+            "games": 593
+          },
+          {
+            "name": "Vash, Freelance Archaeologist",
+            "wr": 60.3,
+            "games": 648
+          },
+          {
+            "name": "D'Ghor Bloodletter",
+            "wr": 60.3,
+            "games": 572
+          },
+          {
+            "name": "Cloak and Phaser",
+            "wr": 60.2,
+            "games": 792
+          },
+          {
+            "name": "Rogue Artificial Intelligence",
+            "wr": 59.6,
+            "games": 758
+          },
+          {
+            "name": "Blastoneuron",
+            "wr": 59.1,
+            "games": 518
+          },
+          {
+            "name": "Hologram Stalker",
+            "wr": 59.0,
+            "games": 722
+          },
+          {
+            "name": "Interstellar Effigy",
+            "wr": 58.9,
+            "games": 1549
+          },
+          {
+            "name": "Ensign Pavel Chekov",
+            "wr": 58.7,
+            "games": 714
+          },
+          {
+            "name": "Earth, Sector 001",
+            "wr": 58.6,
+            "games": 804
+          },
+          {
+            "name": "Khan, Despot by Design",
+            "wr": 58.6,
+            "games": 695
+          },
+          {
+            "name": "Moopsy",
+            "wr": 58.5,
+            "games": 1599
+          },
+          {
+            "name": "Oberth-Class Starship",
+            "wr": 58.5,
+            "games": 812
+          },
+          {
+            "name": "Common Goal",
+            "wr": 58.1,
+            "games": 1782
+          },
+          {
+            "name": "Reckless Impulse",
+            "wr": 58.0,
+            "games": 519
+          },
+          {
+            "name": "Munitions Enthusiast",
+            "wr": 57.9,
+            "games": 674
+          },
+          {
+            "name": "Cha'DIch Investigator",
+            "wr": 57.7,
+            "games": 693
+          },
+          {
+            "name": "Fugitive Listener",
+            "wr": 57.5,
+            "games": 1369
+          },
+          {
+            "name": "Pattern Buffer Preservation",
+            "wr": 57.5,
+            "games": 1256
+          },
+          {
+            "name": "Ferenginar",
+            "wr": 57.4,
+            "games": 784
+          },
+          {
+            "name": "Khaaaaaaaaaaaannn!",
+            "wr": 57.4,
+            "games": 620
+          },
+          {
+            "name": "David and Carol Marcus, Creators",
+            "wr": 57.4,
+            "games": 599
+          },
+          {
+            "name": "Amok Time",
+            "wr": 57.2,
+            "games": 676
+          },
+          {
+            "name": "Planetary Patrol",
+            "wr": 57.1,
+            "games": 1472
+          },
+          {
+            "name": "Orion",
+            "wr": 57.1,
+            "games": 820
+          },
+          {
+            "name": "He's Dead, Jim",
+            "wr": 57.0,
+            "games": 1446
+          },
+          {
+            "name": "Guidance Failure",
+            "wr": 57.0,
+            "games": 937
           }
         ],
         "BR": [
           {
-            "name": "Khaaaaaaaaaaaannn!",
-            "wr": 63.0,
-            "games": 579
-          },
-          {
             "name": "Transporter Malfunction",
-            "wr": 62.8,
-            "games": 680
-          },
-          {
-            "name": "Munitions Enthusiast",
-            "wr": 62.6,
-            "games": 605
-          },
-          {
-            "name": "Hologram Stalker",
-            "wr": 61.5,
-            "games": 714
-          },
-          {
-            "name": "Temporal Anomaly",
-            "wr": 61.1,
-            "games": 532
-          },
-          {
-            "name": "The Traveler",
-            "wr": 61.0,
-            "games": 661
-          },
-          {
-            "name": "Vash, Freelance Archaeologist",
-            "wr": 61.0,
-            "games": 636
-          },
-          {
-            "name": "Fugitive Listener",
-            "wr": 60.4,
-            "games": 1364
-          },
-          {
-            "name": "Amok Time",
-            "wr": 60.4,
-            "games": 647
-          },
-          {
-            "name": "The Duras Sisters",
-            "wr": 60.0,
-            "games": 608
-          },
-          {
-            "name": "Plasma Cascade",
-            "wr": 59.9,
-            "games": 1488
-          },
-          {
-            "name": "Ensign Pavel Chekov",
-            "wr": 59.8,
-            "games": 709
-          },
-          {
-            "name": "Common Goal",
-            "wr": 59.7,
-            "games": 1831
-          },
-          {
-            "name": "D'Ghor Bloodletter",
-            "wr": 59.7,
-            "games": 553
-          },
-          {
-            "name": "Cloak and Phaser",
-            "wr": 59.4,
-            "games": 675
-          },
-          {
-            "name": "Temporal Conqueror",
-            "wr": 59.3,
-            "games": 1915
-          },
-          {
-            "name": "Consider the Prime Directive",
-            "wr": 59.3,
-            "games": 918
-          },
-          {
-            "name": "Guidance Failure",
-            "wr": 58.9,
-            "games": 849
-          },
-          {
-            "name": "Open Communications",
-            "wr": 58.5,
-            "games": 825
-          },
-          {
-            "name": "Make It So",
-            "wr": 58.4,
-            "games": 1086
-          },
-          {
-            "name": "Khan, Despot by Design",
-            "wr": 58.2,
-            "games": 655
-          },
-          {
-            "name": "Daniels, Temporal Agent",
-            "wr": 58.2,
-            "games": 567
-          },
-          {
-            "name": "Interstellar Effigy",
-            "wr": 58.1,
-            "games": 1513
-          },
-          {
-            "name": "Cha'DIch Investigator",
-            "wr": 58.1,
-            "games": 683
-          },
-          {
-            "name": "Perils of the Past",
-            "wr": 58.0,
-            "games": 830
-          },
-          {
-            "name": "Malfunctioning Holodeck",
-            "wr": 57.9,
-            "games": 1281
-          },
-          {
-            "name": "Xenobotanist",
-            "wr": 57.8,
-            "games": 1707
-          },
-          {
-            "name": "Planetary Patrol",
-            "wr": 57.8,
-            "games": 1370
-          },
-          {
-            "name": "Boarding Action",
-            "wr": 57.7,
-            "games": 1345
+            "wr": 63.6,
+            "games": 585
           },
           {
             "name": "Romulus",
-            "wr": 57.6,
-            "games": 622
+            "wr": 62.5,
+            "games": 688
+          },
+          {
+            "name": "Spock, Always Your Friend",
+            "wr": 62.3,
+            "games": 504
+          },
+          {
+            "name": "The Duras Sisters",
+            "wr": 62.1,
+            "games": 593
+          },
+          {
+            "name": "Vash, Freelance Archaeologist",
+            "wr": 60.3,
+            "games": 648
+          },
+          {
+            "name": "D'Ghor Bloodletter",
+            "wr": 60.3,
+            "games": 572
+          },
+          {
+            "name": "Cloak and Phaser",
+            "wr": 60.2,
+            "games": 792
+          },
+          {
+            "name": "Rogue Artificial Intelligence",
+            "wr": 59.6,
+            "games": 758
+          },
+          {
+            "name": "Blastoneuron",
+            "wr": 59.1,
+            "games": 518
+          },
+          {
+            "name": "Hologram Stalker",
+            "wr": 59.0,
+            "games": 722
+          },
+          {
+            "name": "Interstellar Effigy",
+            "wr": 58.9,
+            "games": 1549
+          },
+          {
+            "name": "Ensign Pavel Chekov",
+            "wr": 58.7,
+            "games": 714
+          },
+          {
+            "name": "Earth, Sector 001",
+            "wr": 58.6,
+            "games": 804
+          },
+          {
+            "name": "Khan, Despot by Design",
+            "wr": 58.6,
+            "games": 695
+          },
+          {
+            "name": "Moopsy",
+            "wr": 58.5,
+            "games": 1599
+          },
+          {
+            "name": "Oberth-Class Starship",
+            "wr": 58.5,
+            "games": 812
+          },
+          {
+            "name": "Common Goal",
+            "wr": 58.1,
+            "games": 1782
+          },
+          {
+            "name": "Reckless Impulse",
+            "wr": 58.0,
+            "games": 519
+          },
+          {
+            "name": "Munitions Enthusiast",
+            "wr": 57.9,
+            "games": 674
+          },
+          {
+            "name": "Cha'DIch Investigator",
+            "wr": 57.7,
+            "games": 693
+          },
+          {
+            "name": "Fugitive Listener",
+            "wr": 57.5,
+            "games": 1369
+          },
+          {
+            "name": "Pattern Buffer Preservation",
+            "wr": 57.5,
+            "games": 1256
+          },
+          {
+            "name": "Ferenginar",
+            "wr": 57.4,
+            "games": 784
+          },
+          {
+            "name": "Khaaaaaaaaaaaannn!",
+            "wr": 57.4,
+            "games": 620
+          },
+          {
+            "name": "David and Carol Marcus, Creators",
+            "wr": 57.4,
+            "games": 599
+          },
+          {
+            "name": "Amok Time",
+            "wr": 57.2,
+            "games": 676
+          },
+          {
+            "name": "Planetary Patrol",
+            "wr": 57.1,
+            "games": 1472
+          },
+          {
+            "name": "Orion",
+            "wr": 57.1,
+            "games": 820
+          },
+          {
+            "name": "He's Dead, Jim",
+            "wr": 57.0,
+            "games": 1446
+          },
+          {
+            "name": "Guidance Failure",
+            "wr": 57.0,
+            "games": 937
           }
         ],
         "RG": [
           {
-            "name": "Khaaaaaaaaaaaannn!",
-            "wr": 63.0,
-            "games": 579
-          },
-          {
             "name": "Transporter Malfunction",
-            "wr": 62.8,
-            "games": 680
-          },
-          {
-            "name": "Munitions Enthusiast",
-            "wr": 62.6,
-            "games": 605
-          },
-          {
-            "name": "Hologram Stalker",
-            "wr": 61.5,
-            "games": 714
-          },
-          {
-            "name": "Temporal Anomaly",
-            "wr": 61.1,
-            "games": 532
-          },
-          {
-            "name": "The Traveler",
-            "wr": 61.0,
-            "games": 661
-          },
-          {
-            "name": "Vash, Freelance Archaeologist",
-            "wr": 61.0,
-            "games": 636
-          },
-          {
-            "name": "Fugitive Listener",
-            "wr": 60.4,
-            "games": 1364
-          },
-          {
-            "name": "Amok Time",
-            "wr": 60.4,
-            "games": 647
-          },
-          {
-            "name": "The Duras Sisters",
-            "wr": 60.0,
-            "games": 608
-          },
-          {
-            "name": "Plasma Cascade",
-            "wr": 59.9,
-            "games": 1488
-          },
-          {
-            "name": "Ensign Pavel Chekov",
-            "wr": 59.8,
-            "games": 709
-          },
-          {
-            "name": "Common Goal",
-            "wr": 59.7,
-            "games": 1831
-          },
-          {
-            "name": "D'Ghor Bloodletter",
-            "wr": 59.7,
-            "games": 553
-          },
-          {
-            "name": "Cloak and Phaser",
-            "wr": 59.4,
-            "games": 675
-          },
-          {
-            "name": "Temporal Conqueror",
-            "wr": 59.3,
-            "games": 1915
-          },
-          {
-            "name": "Consider the Prime Directive",
-            "wr": 59.3,
-            "games": 918
-          },
-          {
-            "name": "Guidance Failure",
-            "wr": 58.9,
-            "games": 849
-          },
-          {
-            "name": "Open Communications",
-            "wr": 58.5,
-            "games": 825
-          },
-          {
-            "name": "Make It So",
-            "wr": 58.4,
-            "games": 1086
-          },
-          {
-            "name": "Khan, Despot by Design",
-            "wr": 58.2,
-            "games": 655
-          },
-          {
-            "name": "Daniels, Temporal Agent",
-            "wr": 58.2,
-            "games": 567
-          },
-          {
-            "name": "Interstellar Effigy",
-            "wr": 58.1,
-            "games": 1513
-          },
-          {
-            "name": "Cha'DIch Investigator",
-            "wr": 58.1,
-            "games": 683
-          },
-          {
-            "name": "Perils of the Past",
-            "wr": 58.0,
-            "games": 830
-          },
-          {
-            "name": "Malfunctioning Holodeck",
-            "wr": 57.9,
-            "games": 1281
-          },
-          {
-            "name": "Xenobotanist",
-            "wr": 57.8,
-            "games": 1707
-          },
-          {
-            "name": "Planetary Patrol",
-            "wr": 57.8,
-            "games": 1370
-          },
-          {
-            "name": "Boarding Action",
-            "wr": 57.7,
-            "games": 1345
+            "wr": 63.6,
+            "games": 585
           },
           {
             "name": "Romulus",
-            "wr": 57.6,
-            "games": 622
+            "wr": 62.5,
+            "games": 688
+          },
+          {
+            "name": "Spock, Always Your Friend",
+            "wr": 62.3,
+            "games": 504
+          },
+          {
+            "name": "The Duras Sisters",
+            "wr": 62.1,
+            "games": 593
+          },
+          {
+            "name": "Vash, Freelance Archaeologist",
+            "wr": 60.3,
+            "games": 648
+          },
+          {
+            "name": "D'Ghor Bloodletter",
+            "wr": 60.3,
+            "games": 572
+          },
+          {
+            "name": "Cloak and Phaser",
+            "wr": 60.2,
+            "games": 792
+          },
+          {
+            "name": "Rogue Artificial Intelligence",
+            "wr": 59.6,
+            "games": 758
+          },
+          {
+            "name": "Blastoneuron",
+            "wr": 59.1,
+            "games": 518
+          },
+          {
+            "name": "Hologram Stalker",
+            "wr": 59.0,
+            "games": 722
+          },
+          {
+            "name": "Interstellar Effigy",
+            "wr": 58.9,
+            "games": 1549
+          },
+          {
+            "name": "Ensign Pavel Chekov",
+            "wr": 58.7,
+            "games": 714
+          },
+          {
+            "name": "Earth, Sector 001",
+            "wr": 58.6,
+            "games": 804
+          },
+          {
+            "name": "Khan, Despot by Design",
+            "wr": 58.6,
+            "games": 695
+          },
+          {
+            "name": "Moopsy",
+            "wr": 58.5,
+            "games": 1599
+          },
+          {
+            "name": "Oberth-Class Starship",
+            "wr": 58.5,
+            "games": 812
+          },
+          {
+            "name": "Common Goal",
+            "wr": 58.1,
+            "games": 1782
+          },
+          {
+            "name": "Reckless Impulse",
+            "wr": 58.0,
+            "games": 519
+          },
+          {
+            "name": "Munitions Enthusiast",
+            "wr": 57.9,
+            "games": 674
+          },
+          {
+            "name": "Cha'DIch Investigator",
+            "wr": 57.7,
+            "games": 693
+          },
+          {
+            "name": "Fugitive Listener",
+            "wr": 57.5,
+            "games": 1369
+          },
+          {
+            "name": "Pattern Buffer Preservation",
+            "wr": 57.5,
+            "games": 1256
+          },
+          {
+            "name": "Ferenginar",
+            "wr": 57.4,
+            "games": 784
+          },
+          {
+            "name": "Khaaaaaaaaaaaannn!",
+            "wr": 57.4,
+            "games": 620
+          },
+          {
+            "name": "David and Carol Marcus, Creators",
+            "wr": 57.4,
+            "games": 599
+          },
+          {
+            "name": "Amok Time",
+            "wr": 57.2,
+            "games": 676
+          },
+          {
+            "name": "Planetary Patrol",
+            "wr": 57.1,
+            "games": 1472
+          },
+          {
+            "name": "Orion",
+            "wr": 57.1,
+            "games": 820
+          },
+          {
+            "name": "He's Dead, Jim",
+            "wr": 57.0,
+            "games": 1446
+          },
+          {
+            "name": "Guidance Failure",
+            "wr": 57.0,
+            "games": 937
           }
         ],
         "GW": [
           {
-            "name": "Khaaaaaaaaaaaannn!",
-            "wr": 63.0,
-            "games": 579
-          },
-          {
             "name": "Transporter Malfunction",
-            "wr": 62.8,
-            "games": 680
-          },
-          {
-            "name": "Munitions Enthusiast",
-            "wr": 62.6,
-            "games": 605
-          },
-          {
-            "name": "Hologram Stalker",
-            "wr": 61.5,
-            "games": 714
-          },
-          {
-            "name": "Temporal Anomaly",
-            "wr": 61.1,
-            "games": 532
-          },
-          {
-            "name": "The Traveler",
-            "wr": 61.0,
-            "games": 661
-          },
-          {
-            "name": "Vash, Freelance Archaeologist",
-            "wr": 61.0,
-            "games": 636
-          },
-          {
-            "name": "Fugitive Listener",
-            "wr": 60.4,
-            "games": 1364
-          },
-          {
-            "name": "Amok Time",
-            "wr": 60.4,
-            "games": 647
-          },
-          {
-            "name": "The Duras Sisters",
-            "wr": 60.0,
-            "games": 608
-          },
-          {
-            "name": "Plasma Cascade",
-            "wr": 59.9,
-            "games": 1488
-          },
-          {
-            "name": "Ensign Pavel Chekov",
-            "wr": 59.8,
-            "games": 709
-          },
-          {
-            "name": "Common Goal",
-            "wr": 59.7,
-            "games": 1831
-          },
-          {
-            "name": "D'Ghor Bloodletter",
-            "wr": 59.7,
-            "games": 553
-          },
-          {
-            "name": "Cloak and Phaser",
-            "wr": 59.4,
-            "games": 675
-          },
-          {
-            "name": "Temporal Conqueror",
-            "wr": 59.3,
-            "games": 1915
-          },
-          {
-            "name": "Consider the Prime Directive",
-            "wr": 59.3,
-            "games": 918
-          },
-          {
-            "name": "Guidance Failure",
-            "wr": 58.9,
-            "games": 849
-          },
-          {
-            "name": "Open Communications",
-            "wr": 58.5,
-            "games": 825
-          },
-          {
-            "name": "Make It So",
-            "wr": 58.4,
-            "games": 1086
-          },
-          {
-            "name": "Khan, Despot by Design",
-            "wr": 58.2,
-            "games": 655
-          },
-          {
-            "name": "Daniels, Temporal Agent",
-            "wr": 58.2,
-            "games": 567
-          },
-          {
-            "name": "Interstellar Effigy",
-            "wr": 58.1,
-            "games": 1513
-          },
-          {
-            "name": "Cha'DIch Investigator",
-            "wr": 58.1,
-            "games": 683
-          },
-          {
-            "name": "Perils of the Past",
-            "wr": 58.0,
-            "games": 830
-          },
-          {
-            "name": "Malfunctioning Holodeck",
-            "wr": 57.9,
-            "games": 1281
-          },
-          {
-            "name": "Xenobotanist",
-            "wr": 57.8,
-            "games": 1707
-          },
-          {
-            "name": "Planetary Patrol",
-            "wr": 57.8,
-            "games": 1370
-          },
-          {
-            "name": "Boarding Action",
-            "wr": 57.7,
-            "games": 1345
+            "wr": 63.6,
+            "games": 585
           },
           {
             "name": "Romulus",
-            "wr": 57.6,
-            "games": 622
+            "wr": 62.5,
+            "games": 688
+          },
+          {
+            "name": "Spock, Always Your Friend",
+            "wr": 62.3,
+            "games": 504
+          },
+          {
+            "name": "The Duras Sisters",
+            "wr": 62.1,
+            "games": 593
+          },
+          {
+            "name": "Vash, Freelance Archaeologist",
+            "wr": 60.3,
+            "games": 648
+          },
+          {
+            "name": "D'Ghor Bloodletter",
+            "wr": 60.3,
+            "games": 572
+          },
+          {
+            "name": "Cloak and Phaser",
+            "wr": 60.2,
+            "games": 792
+          },
+          {
+            "name": "Rogue Artificial Intelligence",
+            "wr": 59.6,
+            "games": 758
+          },
+          {
+            "name": "Blastoneuron",
+            "wr": 59.1,
+            "games": 518
+          },
+          {
+            "name": "Hologram Stalker",
+            "wr": 59.0,
+            "games": 722
+          },
+          {
+            "name": "Interstellar Effigy",
+            "wr": 58.9,
+            "games": 1549
+          },
+          {
+            "name": "Ensign Pavel Chekov",
+            "wr": 58.7,
+            "games": 714
+          },
+          {
+            "name": "Earth, Sector 001",
+            "wr": 58.6,
+            "games": 804
+          },
+          {
+            "name": "Khan, Despot by Design",
+            "wr": 58.6,
+            "games": 695
+          },
+          {
+            "name": "Moopsy",
+            "wr": 58.5,
+            "games": 1599
+          },
+          {
+            "name": "Oberth-Class Starship",
+            "wr": 58.5,
+            "games": 812
+          },
+          {
+            "name": "Common Goal",
+            "wr": 58.1,
+            "games": 1782
+          },
+          {
+            "name": "Reckless Impulse",
+            "wr": 58.0,
+            "games": 519
+          },
+          {
+            "name": "Munitions Enthusiast",
+            "wr": 57.9,
+            "games": 674
+          },
+          {
+            "name": "Cha'DIch Investigator",
+            "wr": 57.7,
+            "games": 693
+          },
+          {
+            "name": "Fugitive Listener",
+            "wr": 57.5,
+            "games": 1369
+          },
+          {
+            "name": "Pattern Buffer Preservation",
+            "wr": 57.5,
+            "games": 1256
+          },
+          {
+            "name": "Ferenginar",
+            "wr": 57.4,
+            "games": 784
+          },
+          {
+            "name": "Khaaaaaaaaaaaannn!",
+            "wr": 57.4,
+            "games": 620
+          },
+          {
+            "name": "David and Carol Marcus, Creators",
+            "wr": 57.4,
+            "games": 599
+          },
+          {
+            "name": "Amok Time",
+            "wr": 57.2,
+            "games": 676
+          },
+          {
+            "name": "Planetary Patrol",
+            "wr": 57.1,
+            "games": 1472
+          },
+          {
+            "name": "Orion",
+            "wr": 57.1,
+            "games": 820
+          },
+          {
+            "name": "He's Dead, Jim",
+            "wr": 57.0,
+            "games": 1446
+          },
+          {
+            "name": "Guidance Failure",
+            "wr": 57.0,
+            "games": 937
           }
         ],
         "WB": [
           {
-            "name": "Khaaaaaaaaaaaannn!",
-            "wr": 63.0,
-            "games": 579
-          },
-          {
             "name": "Transporter Malfunction",
-            "wr": 62.8,
-            "games": 680
-          },
-          {
-            "name": "Munitions Enthusiast",
-            "wr": 62.6,
-            "games": 605
-          },
-          {
-            "name": "Hologram Stalker",
-            "wr": 61.5,
-            "games": 714
-          },
-          {
-            "name": "Temporal Anomaly",
-            "wr": 61.1,
-            "games": 532
-          },
-          {
-            "name": "The Traveler",
-            "wr": 61.0,
-            "games": 661
-          },
-          {
-            "name": "Vash, Freelance Archaeologist",
-            "wr": 61.0,
-            "games": 636
-          },
-          {
-            "name": "Fugitive Listener",
-            "wr": 60.4,
-            "games": 1364
-          },
-          {
-            "name": "Amok Time",
-            "wr": 60.4,
-            "games": 647
-          },
-          {
-            "name": "The Duras Sisters",
-            "wr": 60.0,
-            "games": 608
-          },
-          {
-            "name": "Plasma Cascade",
-            "wr": 59.9,
-            "games": 1488
-          },
-          {
-            "name": "Ensign Pavel Chekov",
-            "wr": 59.8,
-            "games": 709
-          },
-          {
-            "name": "Common Goal",
-            "wr": 59.7,
-            "games": 1831
-          },
-          {
-            "name": "D'Ghor Bloodletter",
-            "wr": 59.7,
-            "games": 553
-          },
-          {
-            "name": "Cloak and Phaser",
-            "wr": 59.4,
-            "games": 675
-          },
-          {
-            "name": "Temporal Conqueror",
-            "wr": 59.3,
-            "games": 1915
-          },
-          {
-            "name": "Consider the Prime Directive",
-            "wr": 59.3,
-            "games": 918
-          },
-          {
-            "name": "Guidance Failure",
-            "wr": 58.9,
-            "games": 849
-          },
-          {
-            "name": "Open Communications",
-            "wr": 58.5,
-            "games": 825
-          },
-          {
-            "name": "Make It So",
-            "wr": 58.4,
-            "games": 1086
-          },
-          {
-            "name": "Khan, Despot by Design",
-            "wr": 58.2,
-            "games": 655
-          },
-          {
-            "name": "Daniels, Temporal Agent",
-            "wr": 58.2,
-            "games": 567
-          },
-          {
-            "name": "Interstellar Effigy",
-            "wr": 58.1,
-            "games": 1513
-          },
-          {
-            "name": "Cha'DIch Investigator",
-            "wr": 58.1,
-            "games": 683
-          },
-          {
-            "name": "Perils of the Past",
-            "wr": 58.0,
-            "games": 830
-          },
-          {
-            "name": "Malfunctioning Holodeck",
-            "wr": 57.9,
-            "games": 1281
-          },
-          {
-            "name": "Xenobotanist",
-            "wr": 57.8,
-            "games": 1707
-          },
-          {
-            "name": "Planetary Patrol",
-            "wr": 57.8,
-            "games": 1370
-          },
-          {
-            "name": "Boarding Action",
-            "wr": 57.7,
-            "games": 1345
+            "wr": 63.6,
+            "games": 585
           },
           {
             "name": "Romulus",
-            "wr": 57.6,
-            "games": 622
+            "wr": 62.5,
+            "games": 688
+          },
+          {
+            "name": "Spock, Always Your Friend",
+            "wr": 62.3,
+            "games": 504
+          },
+          {
+            "name": "The Duras Sisters",
+            "wr": 62.1,
+            "games": 593
+          },
+          {
+            "name": "Vash, Freelance Archaeologist",
+            "wr": 60.3,
+            "games": 648
+          },
+          {
+            "name": "D'Ghor Bloodletter",
+            "wr": 60.3,
+            "games": 572
+          },
+          {
+            "name": "Cloak and Phaser",
+            "wr": 60.2,
+            "games": 792
+          },
+          {
+            "name": "Rogue Artificial Intelligence",
+            "wr": 59.6,
+            "games": 758
+          },
+          {
+            "name": "Blastoneuron",
+            "wr": 59.1,
+            "games": 518
+          },
+          {
+            "name": "Hologram Stalker",
+            "wr": 59.0,
+            "games": 722
+          },
+          {
+            "name": "Interstellar Effigy",
+            "wr": 58.9,
+            "games": 1549
+          },
+          {
+            "name": "Ensign Pavel Chekov",
+            "wr": 58.7,
+            "games": 714
+          },
+          {
+            "name": "Earth, Sector 001",
+            "wr": 58.6,
+            "games": 804
+          },
+          {
+            "name": "Khan, Despot by Design",
+            "wr": 58.6,
+            "games": 695
+          },
+          {
+            "name": "Moopsy",
+            "wr": 58.5,
+            "games": 1599
+          },
+          {
+            "name": "Oberth-Class Starship",
+            "wr": 58.5,
+            "games": 812
+          },
+          {
+            "name": "Common Goal",
+            "wr": 58.1,
+            "games": 1782
+          },
+          {
+            "name": "Reckless Impulse",
+            "wr": 58.0,
+            "games": 519
+          },
+          {
+            "name": "Munitions Enthusiast",
+            "wr": 57.9,
+            "games": 674
+          },
+          {
+            "name": "Cha'DIch Investigator",
+            "wr": 57.7,
+            "games": 693
+          },
+          {
+            "name": "Fugitive Listener",
+            "wr": 57.5,
+            "games": 1369
+          },
+          {
+            "name": "Pattern Buffer Preservation",
+            "wr": 57.5,
+            "games": 1256
+          },
+          {
+            "name": "Ferenginar",
+            "wr": 57.4,
+            "games": 784
+          },
+          {
+            "name": "Khaaaaaaaaaaaannn!",
+            "wr": 57.4,
+            "games": 620
+          },
+          {
+            "name": "David and Carol Marcus, Creators",
+            "wr": 57.4,
+            "games": 599
+          },
+          {
+            "name": "Amok Time",
+            "wr": 57.2,
+            "games": 676
+          },
+          {
+            "name": "Planetary Patrol",
+            "wr": 57.1,
+            "games": 1472
+          },
+          {
+            "name": "Orion",
+            "wr": 57.1,
+            "games": 820
+          },
+          {
+            "name": "He's Dead, Jim",
+            "wr": 57.0,
+            "games": 1446
+          },
+          {
+            "name": "Guidance Failure",
+            "wr": 57.0,
+            "games": 937
           }
         ],
         "BG": [
           {
-            "name": "Khaaaaaaaaaaaannn!",
-            "wr": 63.0,
-            "games": 579
-          },
-          {
             "name": "Transporter Malfunction",
-            "wr": 62.8,
-            "games": 680
-          },
-          {
-            "name": "Munitions Enthusiast",
-            "wr": 62.6,
-            "games": 605
-          },
-          {
-            "name": "Hologram Stalker",
-            "wr": 61.5,
-            "games": 714
-          },
-          {
-            "name": "Temporal Anomaly",
-            "wr": 61.1,
-            "games": 532
-          },
-          {
-            "name": "The Traveler",
-            "wr": 61.0,
-            "games": 661
-          },
-          {
-            "name": "Vash, Freelance Archaeologist",
-            "wr": 61.0,
-            "games": 636
-          },
-          {
-            "name": "Fugitive Listener",
-            "wr": 60.4,
-            "games": 1364
-          },
-          {
-            "name": "Amok Time",
-            "wr": 60.4,
-            "games": 647
-          },
-          {
-            "name": "The Duras Sisters",
-            "wr": 60.0,
-            "games": 608
-          },
-          {
-            "name": "Plasma Cascade",
-            "wr": 59.9,
-            "games": 1488
-          },
-          {
-            "name": "Ensign Pavel Chekov",
-            "wr": 59.8,
-            "games": 709
-          },
-          {
-            "name": "Common Goal",
-            "wr": 59.7,
-            "games": 1831
-          },
-          {
-            "name": "D'Ghor Bloodletter",
-            "wr": 59.7,
-            "games": 553
-          },
-          {
-            "name": "Cloak and Phaser",
-            "wr": 59.4,
-            "games": 675
-          },
-          {
-            "name": "Temporal Conqueror",
-            "wr": 59.3,
-            "games": 1915
-          },
-          {
-            "name": "Consider the Prime Directive",
-            "wr": 59.3,
-            "games": 918
-          },
-          {
-            "name": "Guidance Failure",
-            "wr": 58.9,
-            "games": 849
-          },
-          {
-            "name": "Open Communications",
-            "wr": 58.5,
-            "games": 825
-          },
-          {
-            "name": "Make It So",
-            "wr": 58.4,
-            "games": 1086
-          },
-          {
-            "name": "Khan, Despot by Design",
-            "wr": 58.2,
-            "games": 655
-          },
-          {
-            "name": "Daniels, Temporal Agent",
-            "wr": 58.2,
-            "games": 567
-          },
-          {
-            "name": "Interstellar Effigy",
-            "wr": 58.1,
-            "games": 1513
-          },
-          {
-            "name": "Cha'DIch Investigator",
-            "wr": 58.1,
-            "games": 683
-          },
-          {
-            "name": "Perils of the Past",
-            "wr": 58.0,
-            "games": 830
-          },
-          {
-            "name": "Malfunctioning Holodeck",
-            "wr": 57.9,
-            "games": 1281
-          },
-          {
-            "name": "Xenobotanist",
-            "wr": 57.8,
-            "games": 1707
-          },
-          {
-            "name": "Planetary Patrol",
-            "wr": 57.8,
-            "games": 1370
-          },
-          {
-            "name": "Boarding Action",
-            "wr": 57.7,
-            "games": 1345
+            "wr": 63.6,
+            "games": 585
           },
           {
             "name": "Romulus",
-            "wr": 57.6,
-            "games": 622
+            "wr": 62.5,
+            "games": 688
+          },
+          {
+            "name": "Spock, Always Your Friend",
+            "wr": 62.3,
+            "games": 504
+          },
+          {
+            "name": "The Duras Sisters",
+            "wr": 62.1,
+            "games": 593
+          },
+          {
+            "name": "Vash, Freelance Archaeologist",
+            "wr": 60.3,
+            "games": 648
+          },
+          {
+            "name": "D'Ghor Bloodletter",
+            "wr": 60.3,
+            "games": 572
+          },
+          {
+            "name": "Cloak and Phaser",
+            "wr": 60.2,
+            "games": 792
+          },
+          {
+            "name": "Rogue Artificial Intelligence",
+            "wr": 59.6,
+            "games": 758
+          },
+          {
+            "name": "Blastoneuron",
+            "wr": 59.1,
+            "games": 518
+          },
+          {
+            "name": "Hologram Stalker",
+            "wr": 59.0,
+            "games": 722
+          },
+          {
+            "name": "Interstellar Effigy",
+            "wr": 58.9,
+            "games": 1549
+          },
+          {
+            "name": "Ensign Pavel Chekov",
+            "wr": 58.7,
+            "games": 714
+          },
+          {
+            "name": "Earth, Sector 001",
+            "wr": 58.6,
+            "games": 804
+          },
+          {
+            "name": "Khan, Despot by Design",
+            "wr": 58.6,
+            "games": 695
+          },
+          {
+            "name": "Moopsy",
+            "wr": 58.5,
+            "games": 1599
+          },
+          {
+            "name": "Oberth-Class Starship",
+            "wr": 58.5,
+            "games": 812
+          },
+          {
+            "name": "Common Goal",
+            "wr": 58.1,
+            "games": 1782
+          },
+          {
+            "name": "Reckless Impulse",
+            "wr": 58.0,
+            "games": 519
+          },
+          {
+            "name": "Munitions Enthusiast",
+            "wr": 57.9,
+            "games": 674
+          },
+          {
+            "name": "Cha'DIch Investigator",
+            "wr": 57.7,
+            "games": 693
+          },
+          {
+            "name": "Fugitive Listener",
+            "wr": 57.5,
+            "games": 1369
+          },
+          {
+            "name": "Pattern Buffer Preservation",
+            "wr": 57.5,
+            "games": 1256
+          },
+          {
+            "name": "Ferenginar",
+            "wr": 57.4,
+            "games": 784
+          },
+          {
+            "name": "Khaaaaaaaaaaaannn!",
+            "wr": 57.4,
+            "games": 620
+          },
+          {
+            "name": "David and Carol Marcus, Creators",
+            "wr": 57.4,
+            "games": 599
+          },
+          {
+            "name": "Amok Time",
+            "wr": 57.2,
+            "games": 676
+          },
+          {
+            "name": "Planetary Patrol",
+            "wr": 57.1,
+            "games": 1472
+          },
+          {
+            "name": "Orion",
+            "wr": 57.1,
+            "games": 820
+          },
+          {
+            "name": "He's Dead, Jim",
+            "wr": 57.0,
+            "games": 1446
+          },
+          {
+            "name": "Guidance Failure",
+            "wr": 57.0,
+            "games": 937
           }
         ],
         "GU": [
           {
-            "name": "Khaaaaaaaaaaaannn!",
-            "wr": 63.0,
-            "games": 579
-          },
-          {
             "name": "Transporter Malfunction",
-            "wr": 62.8,
-            "games": 680
-          },
-          {
-            "name": "Munitions Enthusiast",
-            "wr": 62.6,
-            "games": 605
-          },
-          {
-            "name": "Hologram Stalker",
-            "wr": 61.5,
-            "games": 714
-          },
-          {
-            "name": "Temporal Anomaly",
-            "wr": 61.1,
-            "games": 532
-          },
-          {
-            "name": "The Traveler",
-            "wr": 61.0,
-            "games": 661
-          },
-          {
-            "name": "Vash, Freelance Archaeologist",
-            "wr": 61.0,
-            "games": 636
-          },
-          {
-            "name": "Fugitive Listener",
-            "wr": 60.4,
-            "games": 1364
-          },
-          {
-            "name": "Amok Time",
-            "wr": 60.4,
-            "games": 647
-          },
-          {
-            "name": "The Duras Sisters",
-            "wr": 60.0,
-            "games": 608
-          },
-          {
-            "name": "Plasma Cascade",
-            "wr": 59.9,
-            "games": 1488
-          },
-          {
-            "name": "Ensign Pavel Chekov",
-            "wr": 59.8,
-            "games": 709
-          },
-          {
-            "name": "Common Goal",
-            "wr": 59.7,
-            "games": 1831
-          },
-          {
-            "name": "D'Ghor Bloodletter",
-            "wr": 59.7,
-            "games": 553
-          },
-          {
-            "name": "Cloak and Phaser",
-            "wr": 59.4,
-            "games": 675
-          },
-          {
-            "name": "Temporal Conqueror",
-            "wr": 59.3,
-            "games": 1915
-          },
-          {
-            "name": "Consider the Prime Directive",
-            "wr": 59.3,
-            "games": 918
-          },
-          {
-            "name": "Guidance Failure",
-            "wr": 58.9,
-            "games": 849
-          },
-          {
-            "name": "Open Communications",
-            "wr": 58.5,
-            "games": 825
-          },
-          {
-            "name": "Make It So",
-            "wr": 58.4,
-            "games": 1086
-          },
-          {
-            "name": "Khan, Despot by Design",
-            "wr": 58.2,
-            "games": 655
-          },
-          {
-            "name": "Daniels, Temporal Agent",
-            "wr": 58.2,
-            "games": 567
-          },
-          {
-            "name": "Interstellar Effigy",
-            "wr": 58.1,
-            "games": 1513
-          },
-          {
-            "name": "Cha'DIch Investigator",
-            "wr": 58.1,
-            "games": 683
-          },
-          {
-            "name": "Perils of the Past",
-            "wr": 58.0,
-            "games": 830
-          },
-          {
-            "name": "Malfunctioning Holodeck",
-            "wr": 57.9,
-            "games": 1281
-          },
-          {
-            "name": "Xenobotanist",
-            "wr": 57.8,
-            "games": 1707
-          },
-          {
-            "name": "Planetary Patrol",
-            "wr": 57.8,
-            "games": 1370
-          },
-          {
-            "name": "Boarding Action",
-            "wr": 57.7,
-            "games": 1345
+            "wr": 63.6,
+            "games": 585
           },
           {
             "name": "Romulus",
-            "wr": 57.6,
-            "games": 622
+            "wr": 62.5,
+            "games": 688
+          },
+          {
+            "name": "Spock, Always Your Friend",
+            "wr": 62.3,
+            "games": 504
+          },
+          {
+            "name": "The Duras Sisters",
+            "wr": 62.1,
+            "games": 593
+          },
+          {
+            "name": "Vash, Freelance Archaeologist",
+            "wr": 60.3,
+            "games": 648
+          },
+          {
+            "name": "D'Ghor Bloodletter",
+            "wr": 60.3,
+            "games": 572
+          },
+          {
+            "name": "Cloak and Phaser",
+            "wr": 60.2,
+            "games": 792
+          },
+          {
+            "name": "Rogue Artificial Intelligence",
+            "wr": 59.6,
+            "games": 758
+          },
+          {
+            "name": "Blastoneuron",
+            "wr": 59.1,
+            "games": 518
+          },
+          {
+            "name": "Hologram Stalker",
+            "wr": 59.0,
+            "games": 722
+          },
+          {
+            "name": "Interstellar Effigy",
+            "wr": 58.9,
+            "games": 1549
+          },
+          {
+            "name": "Ensign Pavel Chekov",
+            "wr": 58.7,
+            "games": 714
+          },
+          {
+            "name": "Earth, Sector 001",
+            "wr": 58.6,
+            "games": 804
+          },
+          {
+            "name": "Khan, Despot by Design",
+            "wr": 58.6,
+            "games": 695
+          },
+          {
+            "name": "Moopsy",
+            "wr": 58.5,
+            "games": 1599
+          },
+          {
+            "name": "Oberth-Class Starship",
+            "wr": 58.5,
+            "games": 812
+          },
+          {
+            "name": "Common Goal",
+            "wr": 58.1,
+            "games": 1782
+          },
+          {
+            "name": "Reckless Impulse",
+            "wr": 58.0,
+            "games": 519
+          },
+          {
+            "name": "Munitions Enthusiast",
+            "wr": 57.9,
+            "games": 674
+          },
+          {
+            "name": "Cha'DIch Investigator",
+            "wr": 57.7,
+            "games": 693
+          },
+          {
+            "name": "Fugitive Listener",
+            "wr": 57.5,
+            "games": 1369
+          },
+          {
+            "name": "Pattern Buffer Preservation",
+            "wr": 57.5,
+            "games": 1256
+          },
+          {
+            "name": "Ferenginar",
+            "wr": 57.4,
+            "games": 784
+          },
+          {
+            "name": "Khaaaaaaaaaaaannn!",
+            "wr": 57.4,
+            "games": 620
+          },
+          {
+            "name": "David and Carol Marcus, Creators",
+            "wr": 57.4,
+            "games": 599
+          },
+          {
+            "name": "Amok Time",
+            "wr": 57.2,
+            "games": 676
+          },
+          {
+            "name": "Planetary Patrol",
+            "wr": 57.1,
+            "games": 1472
+          },
+          {
+            "name": "Orion",
+            "wr": 57.1,
+            "games": 820
+          },
+          {
+            "name": "He's Dead, Jim",
+            "wr": 57.0,
+            "games": 1446
+          },
+          {
+            "name": "Guidance Failure",
+            "wr": 57.0,
+            "games": 937
           }
         ],
         "UR": [
           {
-            "name": "Khaaaaaaaaaaaannn!",
-            "wr": 63.0,
-            "games": 579
-          },
-          {
             "name": "Transporter Malfunction",
-            "wr": 62.8,
-            "games": 680
-          },
-          {
-            "name": "Munitions Enthusiast",
-            "wr": 62.6,
-            "games": 605
-          },
-          {
-            "name": "Hologram Stalker",
-            "wr": 61.5,
-            "games": 714
-          },
-          {
-            "name": "Temporal Anomaly",
-            "wr": 61.1,
-            "games": 532
-          },
-          {
-            "name": "The Traveler",
-            "wr": 61.0,
-            "games": 661
-          },
-          {
-            "name": "Vash, Freelance Archaeologist",
-            "wr": 61.0,
-            "games": 636
-          },
-          {
-            "name": "Fugitive Listener",
-            "wr": 60.4,
-            "games": 1364
-          },
-          {
-            "name": "Amok Time",
-            "wr": 60.4,
-            "games": 647
-          },
-          {
-            "name": "The Duras Sisters",
-            "wr": 60.0,
-            "games": 608
-          },
-          {
-            "name": "Plasma Cascade",
-            "wr": 59.9,
-            "games": 1488
-          },
-          {
-            "name": "Ensign Pavel Chekov",
-            "wr": 59.8,
-            "games": 709
-          },
-          {
-            "name": "Common Goal",
-            "wr": 59.7,
-            "games": 1831
-          },
-          {
-            "name": "D'Ghor Bloodletter",
-            "wr": 59.7,
-            "games": 553
-          },
-          {
-            "name": "Cloak and Phaser",
-            "wr": 59.4,
-            "games": 675
-          },
-          {
-            "name": "Temporal Conqueror",
-            "wr": 59.3,
-            "games": 1915
-          },
-          {
-            "name": "Consider the Prime Directive",
-            "wr": 59.3,
-            "games": 918
-          },
-          {
-            "name": "Guidance Failure",
-            "wr": 58.9,
-            "games": 849
-          },
-          {
-            "name": "Open Communications",
-            "wr": 58.5,
-            "games": 825
-          },
-          {
-            "name": "Make It So",
-            "wr": 58.4,
-            "games": 1086
-          },
-          {
-            "name": "Khan, Despot by Design",
-            "wr": 58.2,
-            "games": 655
-          },
-          {
-            "name": "Daniels, Temporal Agent",
-            "wr": 58.2,
-            "games": 567
-          },
-          {
-            "name": "Interstellar Effigy",
-            "wr": 58.1,
-            "games": 1513
-          },
-          {
-            "name": "Cha'DIch Investigator",
-            "wr": 58.1,
-            "games": 683
-          },
-          {
-            "name": "Perils of the Past",
-            "wr": 58.0,
-            "games": 830
-          },
-          {
-            "name": "Malfunctioning Holodeck",
-            "wr": 57.9,
-            "games": 1281
-          },
-          {
-            "name": "Xenobotanist",
-            "wr": 57.8,
-            "games": 1707
-          },
-          {
-            "name": "Planetary Patrol",
-            "wr": 57.8,
-            "games": 1370
-          },
-          {
-            "name": "Boarding Action",
-            "wr": 57.7,
-            "games": 1345
+            "wr": 63.6,
+            "games": 585
           },
           {
             "name": "Romulus",
-            "wr": 57.6,
-            "games": 622
+            "wr": 62.5,
+            "games": 688
+          },
+          {
+            "name": "Spock, Always Your Friend",
+            "wr": 62.3,
+            "games": 504
+          },
+          {
+            "name": "The Duras Sisters",
+            "wr": 62.1,
+            "games": 593
+          },
+          {
+            "name": "Vash, Freelance Archaeologist",
+            "wr": 60.3,
+            "games": 648
+          },
+          {
+            "name": "D'Ghor Bloodletter",
+            "wr": 60.3,
+            "games": 572
+          },
+          {
+            "name": "Cloak and Phaser",
+            "wr": 60.2,
+            "games": 792
+          },
+          {
+            "name": "Rogue Artificial Intelligence",
+            "wr": 59.6,
+            "games": 758
+          },
+          {
+            "name": "Blastoneuron",
+            "wr": 59.1,
+            "games": 518
+          },
+          {
+            "name": "Hologram Stalker",
+            "wr": 59.0,
+            "games": 722
+          },
+          {
+            "name": "Interstellar Effigy",
+            "wr": 58.9,
+            "games": 1549
+          },
+          {
+            "name": "Ensign Pavel Chekov",
+            "wr": 58.7,
+            "games": 714
+          },
+          {
+            "name": "Earth, Sector 001",
+            "wr": 58.6,
+            "games": 804
+          },
+          {
+            "name": "Khan, Despot by Design",
+            "wr": 58.6,
+            "games": 695
+          },
+          {
+            "name": "Moopsy",
+            "wr": 58.5,
+            "games": 1599
+          },
+          {
+            "name": "Oberth-Class Starship",
+            "wr": 58.5,
+            "games": 812
+          },
+          {
+            "name": "Common Goal",
+            "wr": 58.1,
+            "games": 1782
+          },
+          {
+            "name": "Reckless Impulse",
+            "wr": 58.0,
+            "games": 519
+          },
+          {
+            "name": "Munitions Enthusiast",
+            "wr": 57.9,
+            "games": 674
+          },
+          {
+            "name": "Cha'DIch Investigator",
+            "wr": 57.7,
+            "games": 693
+          },
+          {
+            "name": "Fugitive Listener",
+            "wr": 57.5,
+            "games": 1369
+          },
+          {
+            "name": "Pattern Buffer Preservation",
+            "wr": 57.5,
+            "games": 1256
+          },
+          {
+            "name": "Ferenginar",
+            "wr": 57.4,
+            "games": 784
+          },
+          {
+            "name": "Khaaaaaaaaaaaannn!",
+            "wr": 57.4,
+            "games": 620
+          },
+          {
+            "name": "David and Carol Marcus, Creators",
+            "wr": 57.4,
+            "games": 599
+          },
+          {
+            "name": "Amok Time",
+            "wr": 57.2,
+            "games": 676
+          },
+          {
+            "name": "Planetary Patrol",
+            "wr": 57.1,
+            "games": 1472
+          },
+          {
+            "name": "Orion",
+            "wr": 57.1,
+            "games": 820
+          },
+          {
+            "name": "He's Dead, Jim",
+            "wr": 57.0,
+            "games": 1446
+          },
+          {
+            "name": "Guidance Failure",
+            "wr": 57.0,
+            "games": 937
           }
         ],
         "RW": [
           {
-            "name": "Khaaaaaaaaaaaannn!",
-            "wr": 63.0,
-            "games": 579
-          },
-          {
             "name": "Transporter Malfunction",
-            "wr": 62.8,
-            "games": 680
-          },
-          {
-            "name": "Munitions Enthusiast",
-            "wr": 62.6,
-            "games": 605
-          },
-          {
-            "name": "Hologram Stalker",
-            "wr": 61.5,
-            "games": 714
-          },
-          {
-            "name": "Temporal Anomaly",
-            "wr": 61.1,
-            "games": 532
-          },
-          {
-            "name": "The Traveler",
-            "wr": 61.0,
-            "games": 661
-          },
-          {
-            "name": "Vash, Freelance Archaeologist",
-            "wr": 61.0,
-            "games": 636
-          },
-          {
-            "name": "Fugitive Listener",
-            "wr": 60.4,
-            "games": 1364
-          },
-          {
-            "name": "Amok Time",
-            "wr": 60.4,
-            "games": 647
-          },
-          {
-            "name": "The Duras Sisters",
-            "wr": 60.0,
-            "games": 608
-          },
-          {
-            "name": "Plasma Cascade",
-            "wr": 59.9,
-            "games": 1488
-          },
-          {
-            "name": "Ensign Pavel Chekov",
-            "wr": 59.8,
-            "games": 709
-          },
-          {
-            "name": "Common Goal",
-            "wr": 59.7,
-            "games": 1831
-          },
-          {
-            "name": "D'Ghor Bloodletter",
-            "wr": 59.7,
-            "games": 553
-          },
-          {
-            "name": "Cloak and Phaser",
-            "wr": 59.4,
-            "games": 675
-          },
-          {
-            "name": "Temporal Conqueror",
-            "wr": 59.3,
-            "games": 1915
-          },
-          {
-            "name": "Consider the Prime Directive",
-            "wr": 59.3,
-            "games": 918
-          },
-          {
-            "name": "Guidance Failure",
-            "wr": 58.9,
-            "games": 849
-          },
-          {
-            "name": "Open Communications",
-            "wr": 58.5,
-            "games": 825
-          },
-          {
-            "name": "Make It So",
-            "wr": 58.4,
-            "games": 1086
-          },
-          {
-            "name": "Khan, Despot by Design",
-            "wr": 58.2,
-            "games": 655
-          },
-          {
-            "name": "Daniels, Temporal Agent",
-            "wr": 58.2,
-            "games": 567
-          },
-          {
-            "name": "Interstellar Effigy",
-            "wr": 58.1,
-            "games": 1513
-          },
-          {
-            "name": "Cha'DIch Investigator",
-            "wr": 58.1,
-            "games": 683
-          },
-          {
-            "name": "Perils of the Past",
-            "wr": 58.0,
-            "games": 830
-          },
-          {
-            "name": "Malfunctioning Holodeck",
-            "wr": 57.9,
-            "games": 1281
-          },
-          {
-            "name": "Xenobotanist",
-            "wr": 57.8,
-            "games": 1707
-          },
-          {
-            "name": "Planetary Patrol",
-            "wr": 57.8,
-            "games": 1370
-          },
-          {
-            "name": "Boarding Action",
-            "wr": 57.7,
-            "games": 1345
+            "wr": 63.6,
+            "games": 585
           },
           {
             "name": "Romulus",
-            "wr": 57.6,
-            "games": 622
+            "wr": 62.5,
+            "games": 688
+          },
+          {
+            "name": "Spock, Always Your Friend",
+            "wr": 62.3,
+            "games": 504
+          },
+          {
+            "name": "The Duras Sisters",
+            "wr": 62.1,
+            "games": 593
+          },
+          {
+            "name": "Vash, Freelance Archaeologist",
+            "wr": 60.3,
+            "games": 648
+          },
+          {
+            "name": "D'Ghor Bloodletter",
+            "wr": 60.3,
+            "games": 572
+          },
+          {
+            "name": "Cloak and Phaser",
+            "wr": 60.2,
+            "games": 792
+          },
+          {
+            "name": "Rogue Artificial Intelligence",
+            "wr": 59.6,
+            "games": 758
+          },
+          {
+            "name": "Blastoneuron",
+            "wr": 59.1,
+            "games": 518
+          },
+          {
+            "name": "Hologram Stalker",
+            "wr": 59.0,
+            "games": 722
+          },
+          {
+            "name": "Interstellar Effigy",
+            "wr": 58.9,
+            "games": 1549
+          },
+          {
+            "name": "Ensign Pavel Chekov",
+            "wr": 58.7,
+            "games": 714
+          },
+          {
+            "name": "Earth, Sector 001",
+            "wr": 58.6,
+            "games": 804
+          },
+          {
+            "name": "Khan, Despot by Design",
+            "wr": 58.6,
+            "games": 695
+          },
+          {
+            "name": "Moopsy",
+            "wr": 58.5,
+            "games": 1599
+          },
+          {
+            "name": "Oberth-Class Starship",
+            "wr": 58.5,
+            "games": 812
+          },
+          {
+            "name": "Common Goal",
+            "wr": 58.1,
+            "games": 1782
+          },
+          {
+            "name": "Reckless Impulse",
+            "wr": 58.0,
+            "games": 519
+          },
+          {
+            "name": "Munitions Enthusiast",
+            "wr": 57.9,
+            "games": 674
+          },
+          {
+            "name": "Cha'DIch Investigator",
+            "wr": 57.7,
+            "games": 693
+          },
+          {
+            "name": "Fugitive Listener",
+            "wr": 57.5,
+            "games": 1369
+          },
+          {
+            "name": "Pattern Buffer Preservation",
+            "wr": 57.5,
+            "games": 1256
+          },
+          {
+            "name": "Ferenginar",
+            "wr": 57.4,
+            "games": 784
+          },
+          {
+            "name": "Khaaaaaaaaaaaannn!",
+            "wr": 57.4,
+            "games": 620
+          },
+          {
+            "name": "David and Carol Marcus, Creators",
+            "wr": 57.4,
+            "games": 599
+          },
+          {
+            "name": "Amok Time",
+            "wr": 57.2,
+            "games": 676
+          },
+          {
+            "name": "Planetary Patrol",
+            "wr": 57.1,
+            "games": 1472
+          },
+          {
+            "name": "Orion",
+            "wr": 57.1,
+            "games": 820
+          },
+          {
+            "name": "He's Dead, Jim",
+            "wr": 57.0,
+            "games": 1446
+          },
+          {
+            "name": "Guidance Failure",
+            "wr": 57.0,
+            "games": 937
           }
         ]
       },
-      "archetypeCardsUpdatedAt": "2026-12-06T10:33:18.182862Z"
+      "archetypeCardsUpdatedAt": "2026-12-07T11:45:10.720647Z"
     },
     "fra": {
       "code": "FRA",
       "name": "リアリティ・フラクチャー",
-      "updatedAt": "2026-12-06T10:32:59.166457Z",
+      "updatedAt": "2026-12-07T11:44:51.295565Z",
       "ranking": [
         {
           "name": "Ajani Unrelenting",
@@ -2283,7 +2283,7 @@
           "wr": 52.9
         }
       ],
-      "archetypesUpdatedAt": "2026-12-06T10:33:18.182862Z",
+      "archetypesUpdatedAt": "2026-12-07T11:45:10.720647Z",
       "archetypeCards": {
         "WU": [
           {
@@ -2356,12 +2356,12 @@
           }
         ]
       },
-      "archetypeCardsUpdatedAt": "2026-12-06T10:33:18.182862Z"
+      "archetypeCardsUpdatedAt": "2026-12-07T11:45:10.720647Z"
     },
     "hob": {
       "code": "HOB",
       "name": "ホビット",
-      "updatedAt": "2026-12-06T10:32:59.166457Z",
+      "updatedAt": "2026-12-07T11:44:51.295565Z",
       "ranking": [
         {
           "name": "Fíli the Pathfinder",
@@ -2736,12 +2736,12 @@
           "wr": 51.4
         }
       ],
-      "archetypesUpdatedAt": "2026-12-06T10:33:18.182862Z"
+      "archetypesUpdatedAt": "2026-12-07T11:45:10.720647Z"
     },
     "msh": {
       "code": "MSH",
       "name": "マーベル・スーパー・ヒーローズ",
-      "updatedAt": "2026-12-06T10:32:59.166457Z",
+      "updatedAt": "2026-12-07T11:44:51.295565Z",
       "ranking": [
         {
           "name": "The Super Hero Civil War",
@@ -3116,12 +3116,12 @@
           "wr": 52.3
         }
       ],
-      "archetypesUpdatedAt": "2026-12-06T10:33:18.182862Z"
+      "archetypesUpdatedAt": "2026-12-07T11:45:10.720647Z"
     },
     "sos": {
       "code": "SOS",
       "name": "ストリクスヘイヴンの秘密",
-      "updatedAt": "2026-12-06T10:32:59.166457Z",
+      "updatedAt": "2026-12-07T11:44:51.295565Z",
       "ranking": [
         {
           "name": "Together as One",
@@ -3496,12 +3496,12 @@
           "wr": 49.9
         }
       ],
-      "archetypesUpdatedAt": "2026-12-06T10:33:18.182862Z"
+      "archetypesUpdatedAt": "2026-12-07T11:45:10.720647Z"
     },
     "tmt": {
       "code": "TMT",
       "name": "ティーンエイジ・ミュータント・ニンジャ・タートルズ",
-      "updatedAt": "2026-12-06T10:32:59.166457Z",
+      "updatedAt": "2026-12-07T11:44:51.295565Z",
       "ranking": [
         {
           "name": "Sally Pride, Lioness Leader",
@@ -3876,7 +3876,7 @@
           "wr": 46.8
         }
       ],
-      "archetypesUpdatedAt": "2026-12-06T10:33:18.182862Z"
+      "archetypesUpdatedAt": "2026-12-07T11:45:10.720647Z"
     }
   }
 }
