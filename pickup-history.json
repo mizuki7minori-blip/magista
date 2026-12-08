@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-07",
-    "ids": [
-      "b7894010-fdba-498e-97de-22bd70332439",
-      "f30e9371-2c12-496a-80e1-40c3408defed",
-      "f474d421-5fd0-4d76-95cb-4824a2381a29"
-    ],
-    "en": [
-      "Blade of the Sixth Pride",
-      "Spell Syphon",
-      "Poet's Quill"
-    ]
-  },
-  {
     "date": "2026-11-08",
     "ids": [
       "d2e7198a-0eb5-4d30-973f-4b2d9617436f",
@@ -387,6 +374,19 @@
       "Tomb of Horrors Adventurer",
       "Hazardous Blast",
       "The Fire Crystal"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "ids": [
+      "c65f8949-5e37-4929-994a-ec037814bf63",
+      "abcb5b99-bf5e-402f-97a2-abb1ab39dd72",
+      "aaf9e711-94e1-4869-81b0-baa6380ee873"
+    ],
+    "en": [
+      "Cult Guildmage",
+      "Indulge // Excess",
+      "Summon: Primal Garuda"
     ]
   }
 ]
