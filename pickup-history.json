@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-08",
-    "ids": [
-      "d2e7198a-0eb5-4d30-973f-4b2d9617436f",
-      "5b7b1839-2b44-4446-80b4-ddb59e4e835e",
-      "65c0d59b-3a94-49af-94cd-2ab4820a51f3"
-    ],
-    "en": [
-      "Fan Bearer",
-      "Undercity's Embrace",
-      "Mantle of Leadership"
-    ]
-  },
-  {
     "date": "2026-11-09",
     "ids": [
       "cca33482-0bc5-4fe4-89dc-ba33b2e93831",
@@ -387,6 +374,19 @@
       "Cult Guildmage",
       "Indulge // Excess",
       "Summon: Primal Garuda"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "ids": [
+      "36ab41b7-bcfb-4618-bbfb-70d608dba15a",
+      "49f42896-90cd-4a05-bcca-12b19f780446",
+      "2bfec482-be0d-4768-84e7-1c2c74ea1373"
+    ],
+    "en": [
+      "Stratosoarer",
+      "Cleaver Riot",
+      "Journey to Nowhere"
     ]
   }
 ]
