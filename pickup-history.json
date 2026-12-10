@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-09",
-    "ids": [
-      "cca33482-0bc5-4fe4-89dc-ba33b2e93831",
-      "3c9242fd-915b-4f6d-b4ee-830c9d80c9e8",
-      "a24e05fb-dffb-4400-b4ca-22fdde45e7a7"
-    ],
-    "en": [
-      "Feasting Hobbit",
-      "Desecrated Earth",
-      "Conversion"
-    ]
-  },
-  {
     "date": "2026-11-10",
     "ids": [
       "e62c943e-03ac-4a8a-ad3d-faa76b79824c",
@@ -387,6 +374,19 @@
       "Stratosoarer",
       "Cleaver Riot",
       "Journey to Nowhere"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "ids": [
+      "d1faaa3e-8e99-48e9-bb04-98bd46b7217c",
+      "087018b6-6355-4534-9a35-9336b4b7fccc",
+      "464bfcdb-a82b-4573-92a4-c5e463724fbe"
+    ],
+    "en": [
+      "Escaped Experiment",
+      "Assure // Assemble",
+      "Military Intelligence"
     ]
   }
 ]
