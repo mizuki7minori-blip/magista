@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-11",
-    "ids": [
-      "f42b6510-7322-4733-85ea-7ae6bd6ca8fc",
-      "951b59c5-6d5a-4fca-b3ae-e783814e7e7a",
-      "3e51c060-1e86-4a0e-8fee-8b7273161468"
-    ],
-    "en": [
-      "Quirion Dryad",
-      "Reach of Branches",
-      "Formidable Commons"
-    ]
-  },
-  {
     "date": "2026-11-12",
     "ids": [
       "411b9158-e427-4099-bd30-3fbb22edb553",
@@ -387,6 +374,19 @@
       "Rotisserie Elemental",
       "Yamabushi's Storm",
       "Huatli, Poet of Unity // Roar of the Fifth People"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "ids": [
+      "726cd303-f034-4dbe-8139-550feb59f8f3",
+      "e2376660-20f2-4474-b6fd-d270e0e6a31e",
+      "54e2d2ff-51d2-48a5-ab2e-7d9de8c78b7e"
+    ],
+    "en": [
+      "Stratagem Emulator",
+      "Filigree Fracture",
+      "Epochrasite"
     ]
   }
 ]
