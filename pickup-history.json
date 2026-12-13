@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-12",
-    "ids": [
-      "411b9158-e427-4099-bd30-3fbb22edb553",
-      "66b46257-b64c-4672-bf47-12bf0bcd6f8f",
-      "3fe9367b-def1-4820-9e23-92ce3d7a4afc"
-    ],
-    "en": [
-      "Geyser Drake",
-      "Sylvan Awakening",
-      "Moxite Refinery"
-    ]
-  },
-  {
     "date": "2026-11-13",
     "ids": [
       "58d39991-420b-4eca-967d-49ad3f9a4702",
@@ -387,6 +374,19 @@
       "Stratagem Emulator",
       "Filigree Fracture",
       "Epochrasite"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "ids": [
+      "a090bc9c-d253-4a29-87d6-aa849f856d36",
+      "16da72a3-d980-4dd8-99f2-8191cce00978",
+      "f1e9abfb-c3c8-483e-b446-5c2afc9f6394"
+    ],
+    "en": [
+      "Guardian of Pilgrims",
+      "Mythos of Nethroi",
+      "Floodfarm Verge"
     ]
   }
 ]
