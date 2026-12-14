@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-13",
-    "ids": [
-      "58d39991-420b-4eca-967d-49ad3f9a4702",
-      "3cfb4977-5b6d-4220-9c54-70920b3087ed",
-      "0b9b8e60-51eb-4d4a-95c1-48ca5b8153df"
-    ],
-    "en": [
-      "War-Torch Goblin",
-      "Selective Memory",
-      "Veiled Sentry"
-    ]
-  },
-  {
     "date": "2026-11-14",
     "ids": [
       "05d0b904-a680-4f2f-aaa1-e227a7fe7e79",
@@ -387,6 +374,19 @@
       "Guardian of Pilgrims",
       "Mythos of Nethroi",
       "Floodfarm Verge"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "ids": [
+      "f8a06210-de30-4e87-835e-80a6df5716ca",
+      "3da604fc-68e9-4749-98f9-6fbcebcab9b6",
+      "b5cd9c55-34ad-4e1f-92b2-527c9babc4d4"
+    ],
+    "en": [
+      "Auriok Windwalker",
+      "Bioshift",
+      "Steel Golem"
     ]
   }
 ]
