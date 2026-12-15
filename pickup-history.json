@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-14",
-    "ids": [
-      "05d0b904-a680-4f2f-aaa1-e227a7fe7e79",
-      "e99958bf-458c-403b-aae2-91d60c055ee2",
-      "cd510cf2-df54-4024-919b-e4377cdb2be1"
-    ],
-    "en": [
-      "Unruly Mob",
-      "Concussive Bolt",
-      "Zephyr Net"
-    ]
-  },
-  {
     "date": "2026-11-15",
     "ids": [
       "73fdb375-9c71-421d-8027-8636e3ea8f35",
@@ -387,6 +374,19 @@
       "Auriok Windwalker",
       "Bioshift",
       "Steel Golem"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "ids": [
+      "c3acf94e-3adc-4397-a736-3f6072a5967d",
+      "4a7b89b2-5fe9-4d39-9d42-3ca78bcf6d40",
+      "79f575b3-ebd7-4d6a-acb9-27c16bcc7a39"
+    ],
+    "en": [
+      "Proteus Machine",
+      "Global Ruin",
+      "Primal Cocoon"
     ]
   }
 ]
