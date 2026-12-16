@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-16",
-    "ids": [
-      "8c653a0d-e35a-4596-bed6-b5156192955b",
-      "a1ed0f7e-56c3-4866-89c4-77b81a952955",
-      "8ee2371c-e2c3-412e-b9e9-1ec511c9d537"
-    ],
-    "en": [
-      "Scytheclaw Raptor",
-      "Remove",
-      "Moonfolk Puzzlemaker"
-    ]
-  },
-  {
     "date": "2026-11-17",
     "ids": [
       "446b9626-2e64-4933-afc8-891135b8e3d6",
@@ -387,6 +374,19 @@
       "Anti-Venom, Horrifying Healer",
       "Random Encounter",
       "War Squeak"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "ids": [
+      "f46c72b8-e2e8-42e6-a2e7-ffa5810a9bf3",
+      "e59d70a2-40ac-45b0-995d-65b9caa290c8",
+      "31ead5a5-aa01-4601-8d3e-267b65fce3bb"
+    ],
+    "en": [
+      "Swarm Shambler",
+      "Crosis's Charm",
+      "Armor of Thorns"
     ]
   }
 ]
