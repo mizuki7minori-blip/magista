@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-15",
-    "ids": [
-      "73fdb375-9c71-421d-8027-8636e3ea8f35",
-      "8c04663a-1023-49a5-a0b9-78f24a72fb1e",
-      "a11d890e-38d4-467c-bc04-948979c142e0"
-    ],
-    "en": [
-      "Captain Marvel, Shooting Star",
-      "Nature's Way",
-      "Marit Lage's Slumber"
-    ]
-  },
-  {
     "date": "2026-11-16",
     "ids": [
       "8c653a0d-e35a-4596-bed6-b5156192955b",
@@ -387,6 +374,19 @@
       "Proteus Machine",
       "Global Ruin",
       "Primal Cocoon"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "ids": [
+      "3c7bafe9-80cd-48d0-bcae-e7910c9fb83b",
+      "324493fc-a205-4177-aa94-cf4672844c81",
+      "54702a84-3125-41a7-a875-fe2ec870836d"
+    ],
+    "en": [
+      "Anti-Venom, Horrifying Healer",
+      "Random Encounter",
+      "War Squeak"
     ]
   }
 ]
