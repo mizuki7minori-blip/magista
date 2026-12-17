@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-17",
-    "ids": [
-      "446b9626-2e64-4933-afc8-891135b8e3d6",
-      "973fd4d4-9255-4825-85b7-503606c4e932",
-      "c262e015-f379-484f-894f-1a1deb3c75cc"
-    ],
-    "en": [
-      "Dreadwing",
-      "Sinister Sabotage",
-      "Smoke Bomb"
-    ]
-  },
-  {
     "date": "2026-11-18",
     "ids": [
       "667dae0b-5006-4e38-be80-eae79c2a2a95",
@@ -387,6 +374,19 @@
       "Swarm Shambler",
       "Crosis's Charm",
       "Armor of Thorns"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "ids": [
+      "a66f8b44-0163-4456-b152-4acefab896a4",
+      "c98163f4-4a78-43f8-9855-4a23ebb9ceeb",
+      "62361438-3da4-4ce9-95b8-fc361b824f58"
+    ],
+    "en": [
+      "Malcolm, Keen-Eyed Navigator",
+      "Fully Grown",
+      "Hit It!"
     ]
   }
 ]
