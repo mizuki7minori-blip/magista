@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-19",
-    "ids": [
-      "542be13f-b9c0-4b79-b486-be576c531a82",
-      "8c70980b-3c38-4624-8f19-5e29d271acf5",
-      "a1bdea9f-56d0-411a-9da8-601dd6dc6d32"
-    ],
-    "en": [
-      "Loot, the Key to Everything",
-      "Let the Galaxy Burn",
-      "Eye of Ramos"
-    ]
-  },
-  {
     "date": "2026-11-20",
     "ids": [
       "0585ea6a-ef78-4386-a22c-6b8d8fc6c03c",
@@ -387,6 +374,19 @@
       "Mutant Town Musicians",
       "Galuf's Final Act",
       "Sword of Hours"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "ids": [
+      "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+      "41681a1f-0777-4b96-8c7e-d6a5d1b1c8fc",
+      "6a88784c-d3be-4076-83eb-895cc1b50947"
+    ],
+    "en": [
+      "Quantum Riddler",
+      "Agonizing Demise",
+      "Roving Keep"
     ]
   }
 ]
