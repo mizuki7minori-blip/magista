@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-20",
-    "ids": [
-      "0585ea6a-ef78-4386-a22c-6b8d8fc6c03c",
-      "0ff78353-a26e-4b5a-948d-1c3b41d2dd1f",
-      "155ee24f-a458-4df4-86d5-5eb7396ebf45"
-    ],
-    "en": [
-      "Troll Ascetic",
-      "Oxidize",
-      "Erosion"
-    ]
-  },
-  {
     "date": "2026-11-21",
     "ids": [
       "8485cfaa-1dbf-432b-b5d0-92a6aa6a329b",
@@ -387,6 +374,19 @@
       "Quantum Riddler",
       "Agonizing Demise",
       "Roving Keep"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "ids": [
+      "e091718c-0c26-46d9-b694-f95effbac3e5",
+      "c804ac8e-7427-43c6-b496-3ee6de192f03",
+      "bda5d0aa-3ed0-4f8c-80ae-f9cb8ed0ac82"
+    ],
+    "en": [
+      "Mina and Denn, Wildborn",
+      "Sanctify",
+      "Shredder's Armor"
     ]
   }
 ]
