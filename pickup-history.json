@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-22",
-    "ids": [
-      "47bfee3e-34b4-4b89-aaf8-f74e0c3d3c62",
-      "1ed80dd0-0980-4830-aad2-5b78ca373098",
-      "f6de5bd7-7704-4a0c-a27a-9e565e49f5e9"
-    ],
-    "en": [
-      "Cinder Pyromancer",
-      "Piper's Melody",
-      "Dragonstorm Globe"
-    ]
-  },
-  {
     "date": "2026-11-23",
     "ids": [
       "c208b959-d0e4-4a9a-8255-2c7cc7596767",
@@ -387,6 +374,19 @@
       "Bottle Gnomes",
       "Set Adrift",
       "Clammy Prowler"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "ids": [
+      "e820296a-81b0-401f-959c-7aed8abefce1",
+      "24a29be4-5bc2-469b-b2ce-2fb305c3facb",
+      "245aa786-d607-414f-ab55-b003b2b9faf4"
+    ],
+    "en": [
+      "Entomber Exarch",
+      "Emeritus of Ideation // Ancestral Recall",
+      "Autumnal Gloom // Ancient of the Equinox"
     ]
   }
 ]
