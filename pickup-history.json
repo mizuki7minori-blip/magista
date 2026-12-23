@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-23",
-    "ids": [
-      "c208b959-d0e4-4a9a-8255-2c7cc7596767",
-      "773c7a1e-0f59-4606-a2fc-c47bda760ecd",
-      "2522a9dd-bcf3-4b84-abff-52b9e6dbde34"
-    ],
-    "en": [
-      "Abbey Gargoyles",
-      "Foul Play",
-      "Bag End Banquet"
-    ]
-  },
-  {
     "date": "2026-11-24",
     "ids": [
       "b400536c-ea8b-4237-90da-1d3ac139881d",
@@ -387,6 +374,19 @@
       "Entomber Exarch",
       "Emeritus of Ideation // Ancestral Recall",
       "Autumnal Gloom // Ancient of the Equinox"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "ids": [
+      "c14f973e-b2b0-4d22-87f6-c37f7eb92864",
+      "9b205900-ec39-455e-900b-615ece08a07f",
+      "acb8d6a0-4bbd-4a42-bcac-3656367cc051"
+    ],
+    "en": [
+      "Lowland Oaf",
+      "Cut In",
+      "Arcbound Shikari"
     ]
   }
 ]
