@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-24",
-    "ids": [
-      "b400536c-ea8b-4237-90da-1d3ac139881d",
-      "3d177c04-9aa3-44b8-bbe4-df5de23a4ce6",
-      "921345ce-2eaf-4b95-b65d-1c27204665ed"
-    ],
-    "en": [
-      "Shrapnel Slinger",
-      "Chef's Kiss",
-      "Transmogrifying Wand"
-    ]
-  },
-  {
     "date": "2026-11-25",
     "ids": [
       "8933297c-62f1-4df9-91b8-2d3481db77e5",
@@ -387,6 +374,19 @@
       "Lowland Oaf",
       "Cut In",
       "Arcbound Shikari"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "ids": [
+      "759e454e-ee8c-4b0e-9503-26e4c0a2a8f9",
+      "6b530534-5c02-4874-9256-501102ef8a5f",
+      "10495c22-2456-4b93-afa9-0c3c53075efe"
+    ],
+    "en": [
+      "Scarred Vinebreeder",
+      "Touch of the Void",
+      "Cowed by Wisdom"
     ]
   }
 ]
