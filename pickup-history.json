@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-26",
-    "ids": [
-      "7b1599c0-bb4f-48f8-a358-dc60166b13e7",
-      "285fecb7-f872-454d-ac2f-bc5615c70cd8",
-      "7df45a2a-75bc-4343-8dad-3a642efd13ee"
-    ],
-    "en": [
-      "Vishgraz, the Doomhive",
-      "Nightmare Unmaking",
-      "Metalhead"
-    ]
-  },
-  {
     "date": "2026-11-27",
     "ids": [
       "8137e765-4df9-469f-a527-dee91d58fb7e",
@@ -387,6 +374,19 @@
       "Tomik, Wielder of Law",
       "First Family",
       "Duskmantle, House of Shadow"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "ids": [
+      "50b5faff-acaa-426b-9f3e-1005c0392e6c",
+      "f51ed0b4-c144-458e-b97c-618b9e1cf25d",
+      "c08ce0ec-e3fc-4fc3-a7b0-ce8e8fd079c0"
+    ],
+    "en": [
+      "Karolina Dean, Runaway",
+      "Essence Backlash",
+      "Diviner's Wand"
     ]
   }
 ]
