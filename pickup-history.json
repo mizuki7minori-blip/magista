@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-27",
-    "ids": [
-      "8137e765-4df9-469f-a527-dee91d58fb7e",
-      "a35b7fd3-fdef-4414-b720-978f7ce70bff",
-      "33e85a8a-86df-4cdc-a9cc-8cbabe92c3c0"
-    ],
-    "en": [
-      "Kjeldoran Royal Guard",
-      "Rebel Salvo",
-      "Urza's Mine"
-    ]
-  },
-  {
     "date": "2026-11-28",
     "ids": [
       "3ee451e7-2b2f-4ce7-af96-540bba555c60",
@@ -387,6 +374,19 @@
       "Karolina Dean, Runaway",
       "Essence Backlash",
       "Diviner's Wand"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "ids": [
+      "5ec9f317-887a-4e08-a165-e7cf15eb071d",
+      "fe371e3a-976f-41d8-ad58-4b3b61415d71",
+      "562d71b9-1646-474e-9293-55da6947a758"
+    ],
+    "en": [
+      "Enraging Licid",
+      "Crystal Spray",
+      "Agadeem's Awakening // Agadeem, the Undercrypt"
     ]
   }
 ]
