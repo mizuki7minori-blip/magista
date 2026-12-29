@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-28",
-    "ids": [
-      "3ee451e7-2b2f-4ce7-af96-540bba555c60",
-      "6082f66e-3641-4b09-bb04-86bf29ee1c6f",
-      "03220765-8a9d-4d4a-88d5-98df975ce13c"
-    ],
-    "en": [
-      "King of the Oathbreakers",
-      "Return of the Nightstalkers",
-      "Sangrite Backlash"
-    ]
-  },
-  {
     "date": "2026-11-29",
     "ids": [
       "a4374baa-a846-4b34-afbf-6bb7feb4648c",
@@ -387,6 +374,19 @@
       "Enraging Licid",
       "Crystal Spray",
       "Agadeem's Awakening // Agadeem, the Undercrypt"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "ids": [
+      "57bbd80b-290f-461e-8dc6-26ba4d673fa9",
+      "de96ef93-a2e0-409d-9d25-fcb2405039b5",
+      "0f7d76a9-3f47-4cfa-882b-1790256d15b2"
+    ],
+    "en": [
+      "Dawnhand Eulogist",
+      "Dazzling Beauty",
+      "Sightless Brawler"
     ]
   }
 ]
