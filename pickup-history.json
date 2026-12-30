@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-11-30",
-    "ids": [
-      "310f141c-7f37-4729-aed6-dd9c09db448d",
-      "4f5ebbb8-f49b-488f-bb85-888aaa918bdd",
-      "118da256-d1ea-44e8-9026-317e49694d29"
-    ],
-    "en": [
-      "Blood Artist",
-      "Gumdrop Poisoner // Tempt with Treats",
-      "Forger's Foundry"
-    ]
-  },
-  {
     "date": "2026-12-01",
     "ids": [
       "900b9409-9c16-414d-8674-2ea42c2415a1",
@@ -387,6 +374,19 @@
       "Volo, Guide to Monsters",
       "Balance of Power",
       "Bandit's Haul"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "ids": [
+      "0ad44727-41c3-471c-b038-1bf43c5f296a",
+      "ee5a4902-f993-4fe6-92da-38636962c558",
+      "7545adab-b6f8-496d-8c25-416c7ec85fa2"
+    ],
+    "en": [
+      "Core Prowler",
+      "Shriek of Dread",
+      "Dire Undercurrents"
     ]
   }
 ]
