@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-12-01",
-    "ids": [
-      "900b9409-9c16-414d-8674-2ea42c2415a1",
-      "ebbd5b9c-07ff-4b42-81c2-ba09539f3a42",
-      "8ba5af76-2485-4fd6-bd2e-fe90d1f2691c"
-    ],
-    "en": [
-      "Magmakin Artillerist",
-      "Breach the Multiverse",
-      "Wreckage Wickerfolk"
-    ]
-  },
-  {
     "date": "2026-12-02",
     "ids": [
       "e8e88e9a-0097-49ac-8b23-482a3190f21b",
@@ -387,6 +374,19 @@
       "Core Prowler",
       "Shriek of Dread",
       "Dire Undercurrents"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "ids": [
+      "da67c329-ca12-45fc-a9cd-8fb6f27501a9",
+      "3e5cd60f-8fef-4152-a957-0a803997b3da",
+      "f343b6f9-41c3-419b-a57c-a7b08603ef5c"
+    ],
+    "en": [
+      "Demon's Jester",
+      "Invoke Justice",
+      "Shadow of the Goblin"
     ]
   }
 ]
