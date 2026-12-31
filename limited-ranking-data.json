@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T09:33:14.153337Z",
+  "generatedAt": "2026-12-31T09:35:56.857514Z",
   "source": "17Lands PremierDraft",
   "sets": {
     "trk": {
@@ -8,1907 +8,1807 @@
       "ranking": [
         {
           "name": "U.S.S. Enterprise-A, Free Spirit",
-          "wr": 68.0,
-          "games": 4680
+          "wr": 68.1,
+          "games": 4749
         },
         {
           "name": "U.S.S. Discovery, at Black Alert",
           "wr": 66.3,
-          "games": 10601
+          "games": 10733
         },
         {
           "name": "Excalbian Gamemaster",
-          "wr": 66.0,
-          "games": 5417
-        },
-        {
-          "name": "Bristly Bill, Spine Sower",
-          "wr": 64.9,
-          "games": 1000
+          "wr": 65.9,
+          "games": 5476
         },
         {
           "name": "Captain Jean-Luc Picard",
+          "wr": 64.9,
+          "games": 4724
+        },
+        {
+          "name": "Bristly Bill, Spine Sower",
           "wr": 64.8,
-          "games": 4668
+          "games": 1007
         },
         {
           "name": "Prosper, Tome-Bound",
           "wr": 64.7,
-          "games": 845
+          "games": 861
         },
         {
           "name": "Captain Jonathan Archer",
           "wr": 64.6,
-          "games": 11033
+          "games": 11180
         },
         {
           "name": "Sheoldred, the Apocalypse",
           "wr": 64.2,
-          "games": 964
+          "games": 986
         },
         {
           "name": "The Wrath of Khan",
-          "wr": 63.6,
-          "games": 11019
+          "wr": 63.7,
+          "games": 11183
         },
         {
           "name": "Jadzia Dax, Living Legacy",
-          "wr": 63.6,
-          "games": 4960
+          "wr": 63.5,
+          "games": 4986
         },
         {
           "name": "The Destruction of Praxis",
           "wr": 63.1,
-          "games": 10038
+          "games": 10132
         },
         {
           "name": "Holo-Engineer",
           "wr": 63.0,
-          "games": 10973
+          "games": 11060
         },
         {
           "name": "Georgiou, Terran Emperor",
-          "wr": 62.5,
-          "games": 4455
+          "wr": 62.7,
+          "games": 4510
         },
         {
           "name": "Captain James T. Kirk",
-          "wr": 62.3,
-          "games": 4821
+          "wr": 62.2,
+          "games": 4889
         },
         {
           "name": "Captain Kathryn Janeway",
-          "wr": 61.6,
-          "games": 4784
+          "wr": 61.7,
+          "games": 4864
         },
         {
           "name": "The Duras Sisters",
-          "wr": 61.3,
-          "games": 30292
+          "wr": 61.4,
+          "games": 30619
         },
         {
           "name": "Nog, Ambitious Cadet",
           "wr": 61.3,
-          "games": 10710
+          "games": 10823
+        },
+        {
+          "name": "Primary Unimatrix Adjunct",
+          "wr": 61.3,
+          "games": 6893
         },
         {
           "name": "Will Riker, First in the Field",
           "wr": 61.2,
-          "games": 10568
+          "games": 10715
         },
         {
-          "name": "Primary Unimatrix Adjunct",
-          "wr": 61.2,
-          "games": 6812
+          "name": "Decree of Pain",
+          "wr": 61.1,
+          "games": 745
         },
         {
           "name": "Transporter Malfunction",
           "wr": 61.0,
-          "games": 30404
-        },
-        {
-          "name": "Decree of Pain",
-          "wr": 61.0,
-          "games": 729
+          "games": 30798
         },
         {
           "name": "Armus, Skin of Evil",
           "wr": 60.9,
-          "games": 9875
+          "games": 9956
         },
         {
           "name": "Hologram Stalker",
           "wr": 60.8,
-          "games": 34246
+          "games": 34638
         },
         {
           "name": "Salt Vampire",
-          "wr": 60.7,
-          "games": 9102
+          "wr": 60.8,
+          "games": 9190
         },
         {
           "name": "Cloak and Phaser",
           "wr": 60.6,
-          "games": 34890
+          "games": 35215
         },
         {
           "name": "Munitions Enthusiast",
           "wr": 60.6,
-          "games": 31598
+          "games": 31991
         },
         {
           "name": "Seven of Nine, Unassimilated",
-          "wr": 60.6,
-          "games": 4979
+          "wr": 60.5,
+          "games": 5015
         },
         {
           "name": "Khan, Despot by Design",
           "wr": 60.4,
-          "games": 30925
+          "games": 31284
         },
         {
           "name": "The Traveler",
           "wr": 60.4,
-          "games": 27742
+          "games": 28056
+        },
+        {
+          "name": "Q, Stacking the Deck",
+          "wr": 60.1,
+          "games": 4927
         },
         {
           "name": "Borg Cube",
           "wr": 60.1,
-          "games": 4143
-        },
-        {
-          "name": "Q, Stacking the Deck",
-          "wr": 60.0,
-          "games": 4878
+          "games": 4198
         },
         {
           "name": "Captain Pike, Fullness of Time",
           "wr": 59.8,
-          "games": 10667
+          "games": 10778
         },
         {
           "name": "Q Continuum",
           "wr": 59.7,
-          "games": 9755
+          "games": 9855
         },
         {
-          "name": "General Chang, Cold Warrior",
-          "wr": 59.6,
-          "games": 6260
+          "name": "Ertai Resurrected",
+          "wr": 59.7,
+          "games": 786
         },
         {
           "name": "Crystalline Entity",
           "wr": 59.6,
-          "games": 3611
+          "games": 3650
         },
         {
           "name": "Spock, Always Your Friend",
           "wr": 59.5,
-          "games": 20897
+          "games": 21168
         },
         {
           "name": "Khaaaaaaaaaaaannn!",
           "wr": 59.4,
-          "games": 30683
+          "games": 30980
         },
         {
-          "name": "Ertai Resurrected",
-          "wr": 59.3,
-          "games": 776
+          "name": "General Chang, Cold Warrior",
+          "wr": 59.4,
+          "games": 6314
         },
         {
           "name": "D'Ghor Bloodletter",
           "wr": 59.2,
-          "games": 26149
+          "games": 26387
         },
         {
           "name": "Tasha Yar, Out of Time",
           "wr": 59.2,
-          "games": 9769
+          "games": 9882
         },
         {
           "name": "Dr. Leonard \"Bones\" McCoy",
           "wr": 59.2,
-          "games": 9719
-        },
-        {
-          "name": "Antagonist Incorporator",
-          "wr": 59.2,
-          "games": 6782
+          "games": 9804
         },
         {
           "name": "Rishkar, Peema Renegade",
           "wr": 59.2,
-          "games": 826
+          "games": 828
+        },
+        {
+          "name": "Antagonist Incorporator",
+          "wr": 59.1,
+          "games": 6872
+        },
+        {
+          "name": "Ensign Pavel Chekov",
+          "wr": 58.9,
+          "games": 28693
+        },
+        {
+          "name": "Amok Time",
+          "wr": 58.9,
+          "games": 28601
+        },
+        {
+          "name": "Storied Veteran",
+          "wr": 58.9,
+          "games": 20395
         },
         {
           "name": "Common Goal",
           "wr": 58.8,
-          "games": 81897
+          "games": 82859
         },
         {
-          "name": "Ensign Pavel Chekov",
+          "name": "Vash, Freelance Archaeologist",
           "wr": 58.8,
-          "games": 28313
-        },
-        {
-          "name": "Amok Time",
-          "wr": 58.8,
-          "games": 28306
+          "games": 27799
         },
         {
           "name": "Blastoneuron",
           "wr": 58.8,
-          "games": 24775
-        },
-        {
-          "name": "Storied Veteran",
-          "wr": 58.8,
-          "games": 20152
+          "games": 25075
         },
         {
           "name": "Subcommander T'Pol",
           "wr": 58.8,
-          "games": 9584
-        },
-        {
-          "name": "Vash, Freelance Archaeologist",
-          "wr": 58.7,
-          "games": 27542
+          "games": 9697
         },
         {
           "name": "L'Rell, Fierce Visionary",
           "wr": 58.7,
-          "games": 19493
+          "games": 19736
+        },
+        {
+          "name": "Death Is Irrelevant",
+          "wr": 58.6,
+          "games": 3887
         },
         {
           "name": "Tatyova, Benthic Druid",
           "wr": 58.6,
-          "games": 830
+          "games": 838
+        },
+        {
+          "name": "Torbran, Thane of Red Fell",
+          "wr": 58.6,
+          "games": 758
         },
         {
           "name": "U.S.S. Enterprise-D, Galaxy-Class",
           "wr": 58.5,
-          "games": 9898
+          "games": 10002
         },
         {
           "name": "MACO Strike Team",
-          "wr": 58.5,
-          "games": 8992
-        },
-        {
-          "name": "Death Is Irrelevant",
-          "wr": 58.5,
-          "games": 3846
+          "wr": 58.4,
+          "games": 9082
         },
         {
           "name": "Temporal Conqueror",
           "wr": 58.3,
-          "games": 80740
-        },
-        {
-          "name": "Torbran, Thane of Red Fell",
-          "wr": 58.3,
-          "games": 746
+          "games": 81579
         },
         {
           "name": "Xenobotanist",
           "wr": 58.2,
-          "games": 77268
+          "games": 78108
         },
         {
           "name": "Dal R'El, Augment Orphan",
           "wr": 58.2,
-          "games": 20455
+          "games": 20649
         },
         {
-          "name": "Pah-Wraith",
+          "name": "Temporal Anomaly",
           "wr": 58.1,
-          "games": 9135
+          "games": 24572
         }
       ],
       "archetypes": [
         {
           "code": "BR",
           "name": "黒赤（ラクドス）",
-          "wins": 35129,
-          "games": 60228,
+          "wins": 35517,
+          "games": 60891,
           "wr": 58.3
         },
         {
           "code": "RG",
           "name": "赤緑（グルール）",
-          "wins": 24656,
-          "games": 42955,
+          "wins": 24890,
+          "games": 43381,
           "wr": 57.4
         },
         {
           "code": "RW",
           "name": "赤白（ボロス）",
-          "wins": 18617,
-          "games": 32913,
+          "wins": 18827,
+          "games": 33258,
           "wr": 56.6
         },
         {
           "code": "BG",
           "name": "黒緑（ゴルガリ）",
-          "wins": 15955,
-          "games": 28186,
+          "wins": 16179,
+          "games": 28573,
           "wr": 56.6
         },
         {
           "code": "UR",
           "name": "青赤（イゼット）",
-          "wins": 13011,
-          "games": 23152,
-          "wr": 56.2
+          "wins": 13220,
+          "games": 23499,
+          "wr": 56.3
         },
         {
           "code": "GU",
           "name": "緑青（シミック）",
-          "wins": 23065,
-          "games": 41456,
-          "wr": 55.6
+          "wins": 23364,
+          "games": 41962,
+          "wr": 55.7
         },
         {
           "code": "WB",
           "name": "白黒（オルゾフ）",
-          "wins": 20004,
-          "games": 36636,
+          "wins": 20215,
+          "games": 37037,
           "wr": 54.6
         },
         {
           "code": "WU",
           "name": "白青（アゾリウス）",
-          "wins": 6896,
-          "games": 12688,
+          "wins": 6989,
+          "games": 12853,
           "wr": 54.4
         },
         {
           "code": "GW",
           "name": "緑白（セレズニア）",
-          "wins": 7961,
-          "games": 14893,
+          "wins": 8026,
+          "games": 15008,
           "wr": 53.5
         },
         {
           "code": "UB",
           "name": "青黒（ディミーア）",
-          "wins": 8346,
-          "games": 16538,
-          "wr": 50.5
+          "wins": 8449,
+          "games": 16707,
+          "wr": 50.6
         }
       ],
-      "updatedAt": "2026-12-30T09:32:53.571077Z",
-      "archetypesUpdatedAt": "2026-12-30T09:33:14.153337Z",
+      "updatedAt": "2026-12-31T09:35:36.344461Z",
+      "archetypesUpdatedAt": "2026-12-31T09:35:56.857514Z",
       "archetypeCards": {
         "WU": [
           {
-            "name": "Moopsy",
-            "wr": 60.9,
-            "games": 872
-          },
-          {
-            "name": "First Contact",
-            "wr": 60.4,
-            "games": 536
-          },
-          {
-            "name": "Common Goal",
-            "wr": 60.2,
-            "games": 1141
-          },
-          {
-            "name": "Xindi Surveyors",
-            "wr": 59.9,
-            "games": 543
-          },
-          {
-            "name": "Temporal Conqueror",
-            "wr": 59.8,
-            "games": 995
-          },
-          {
-            "name": "Xenobotanist",
-            "wr": 59.7,
-            "games": 978
-          },
-          {
-            "name": "Pattern Buffer Preservation",
-            "wr": 59.5,
-            "games": 817
-          },
-          {
-            "name": "He's Dead, Jim",
-            "wr": 58.1,
-            "games": 879
-          },
-          {
-            "name": "Interstellar Effigy",
-            "wr": 57.9,
-            "games": 1017
-          },
-          {
-            "name": "Planetary Patrol",
-            "wr": 57.3,
-            "games": 879
-          },
-          {
-            "name": "Eject the Warp Core",
-            "wr": 57.1,
-            "games": 891
-          },
-          {
-            "name": "Consider the Prime Directive",
-            "wr": 57.1,
-            "games": 637
+            "name": "Dominion Assault Force",
+            "wr": 62.2,
+            "games": 649
           },
           {
             "name": "Make It So",
-            "wr": 57.0,
+            "wr": 62.0,
+            "games": 631
+          },
+          {
+            "name": "Starfleet Spanner Jockey",
+            "wr": 60.4,
+            "games": 507
+          },
+          {
+            "name": "Consider the Prime Directive",
+            "wr": 60.2,
+            "games": 590
+          },
+          {
+            "name": "Malfunctioning Holodeck",
+            "wr": 58.9,
+            "games": 593
+          },
+          {
+            "name": "Moopsy",
+            "wr": 58.8,
+            "games": 816
+          },
+          {
+            "name": "Plasma Cascade",
+            "wr": 58.6,
+            "games": 916
+          },
+          {
+            "name": "Savvy Profiteer",
+            "wr": 58.6,
+            "games": 625
+          },
+          {
+            "name": "Common Goal",
+            "wr": 58.5,
+            "games": 962
+          },
+          {
+            "name": "Interstellar Effigy",
+            "wr": 58.4,
             "games": 810
           },
           {
-            "name": "Dominion Assault Force",
-            "wr": 57.0,
-            "games": 703
+            "name": "Temporal Conqueror",
+            "wr": 58.3,
+            "games": 839
           },
           {
-            "name": "Tenacious Drone",
-            "wr": 56.9,
-            "games": 561
+            "name": "Planetary Patrol",
+            "wr": 58.2,
+            "games": 902
           },
           {
-            "name": "Fugitive Listener",
-            "wr": 56.7,
-            "games": 836
+            "name": "Boarding Action",
+            "wr": 58.2,
+            "games": 850
+          },
+          {
+            "name": "Planetary Bombardment",
+            "wr": 57.9,
+            "games": 748
+          },
+          {
+            "name": "Genesis Effect",
+            "wr": 57.8,
+            "games": 580
+          },
+          {
+            "name": "Xenobotanist",
+            "wr": 57.7,
+            "games": 840
+          },
+          {
+            "name": "Astute Terraformer",
+            "wr": 57.6,
+            "games": 839
+          },
+          {
+            "name": "Eject the Warp Core",
+            "wr": 57.4,
+            "games": 697
+          },
+          {
+            "name": "Cantankerous Captain",
+            "wr": 56.6,
+            "games": 924
+          },
+          {
+            "name": "Pattern Buffer Preservation",
+            "wr": 56.6,
+            "games": 622
           },
           {
             "name": "Cold-Blooded Crew",
             "wr": 56.5,
-            "games": 731
+            "games": 552
           },
           {
-            "name": "Perils of the Past",
-            "wr": 56.5,
-            "games": 558
-          },
-          {
-            "name": "Astute Terraformer",
-            "wr": 56.2,
-            "games": 953
-          },
-          {
-            "name": "Malfunctioning Holodeck",
+            "name": "Fugitive Listener",
             "wr": 56.0,
-            "games": 659
+            "games": 716
           },
           {
-            "name": "Silicate Surveyor",
-            "wr": 55.9,
-            "games": 538
+            "name": "He's Dead, Jim",
+            "wr": 55.7,
+            "games": 715
           },
           {
-            "name": "Unexplored Territory",
-            "wr": 55.5,
-            "games": 780
+            "name": "Xindi Surveyors",
+            "wr": 55.4,
+            "games": 543
           },
           {
-            "name": "Plasma Cascade",
-            "wr": 55.2,
-            "games": 890
-          },
-          {
-            "name": "Class-F Shuttlecraft",
-            "wr": 55.2,
-            "games": 560
+            "name": "Tenacious Drone",
+            "wr": 55.3,
+            "games": 546
           },
           {
             "name": "Cybernetic Specialist",
-            "wr": 55.1,
-            "games": 608
+            "wr": 55.2,
+            "games": 581
           },
           {
-            "name": "Starfleet Spanner Jockey",
+            "name": "Unexplored Territory",
             "wr": 55.0,
-            "games": 505
+            "games": 629
           },
           {
-            "name": "Planetary Bombardment",
-            "wr": 54.8,
-            "games": 1001
-          },
-          {
-            "name": "Cantankerous Captain",
-            "wr": 54.5,
-            "games": 969
-          },
-          {
-            "name": "Savvy Profiteer",
-            "wr": 54.3,
-            "games": 661
-          },
-          {
-            "name": "Oberth-Class Starship",
-            "wr": 54.2,
-            "games": 517
+            "name": "Silicate Surveyor",
+            "wr": 54.9,
+            "games": 541
           }
         ],
         "UB": [
           {
-            "name": "Moopsy",
-            "wr": 60.9,
-            "games": 872
-          },
-          {
-            "name": "First Contact",
-            "wr": 60.4,
-            "games": 536
-          },
-          {
-            "name": "Common Goal",
-            "wr": 60.2,
-            "games": 1141
-          },
-          {
-            "name": "Xindi Surveyors",
-            "wr": 59.9,
-            "games": 543
-          },
-          {
-            "name": "Temporal Conqueror",
-            "wr": 59.8,
-            "games": 995
-          },
-          {
-            "name": "Xenobotanist",
-            "wr": 59.7,
-            "games": 978
-          },
-          {
-            "name": "Pattern Buffer Preservation",
-            "wr": 59.5,
-            "games": 817
-          },
-          {
-            "name": "He's Dead, Jim",
-            "wr": 58.1,
-            "games": 879
-          },
-          {
-            "name": "Interstellar Effigy",
-            "wr": 57.9,
-            "games": 1017
-          },
-          {
-            "name": "Planetary Patrol",
-            "wr": 57.3,
-            "games": 879
-          },
-          {
-            "name": "Eject the Warp Core",
-            "wr": 57.1,
-            "games": 891
-          },
-          {
-            "name": "Consider the Prime Directive",
-            "wr": 57.1,
-            "games": 637
+            "name": "Dominion Assault Force",
+            "wr": 62.2,
+            "games": 649
           },
           {
             "name": "Make It So",
-            "wr": 57.0,
+            "wr": 62.0,
+            "games": 631
+          },
+          {
+            "name": "Starfleet Spanner Jockey",
+            "wr": 60.4,
+            "games": 507
+          },
+          {
+            "name": "Consider the Prime Directive",
+            "wr": 60.2,
+            "games": 590
+          },
+          {
+            "name": "Malfunctioning Holodeck",
+            "wr": 58.9,
+            "games": 593
+          },
+          {
+            "name": "Moopsy",
+            "wr": 58.8,
+            "games": 816
+          },
+          {
+            "name": "Plasma Cascade",
+            "wr": 58.6,
+            "games": 916
+          },
+          {
+            "name": "Savvy Profiteer",
+            "wr": 58.6,
+            "games": 625
+          },
+          {
+            "name": "Common Goal",
+            "wr": 58.5,
+            "games": 962
+          },
+          {
+            "name": "Interstellar Effigy",
+            "wr": 58.4,
             "games": 810
           },
           {
-            "name": "Dominion Assault Force",
-            "wr": 57.0,
-            "games": 703
+            "name": "Temporal Conqueror",
+            "wr": 58.3,
+            "games": 839
           },
           {
-            "name": "Tenacious Drone",
-            "wr": 56.9,
-            "games": 561
+            "name": "Planetary Patrol",
+            "wr": 58.2,
+            "games": 902
           },
           {
-            "name": "Fugitive Listener",
-            "wr": 56.7,
-            "games": 836
+            "name": "Boarding Action",
+            "wr": 58.2,
+            "games": 850
+          },
+          {
+            "name": "Planetary Bombardment",
+            "wr": 57.9,
+            "games": 748
+          },
+          {
+            "name": "Genesis Effect",
+            "wr": 57.8,
+            "games": 580
+          },
+          {
+            "name": "Xenobotanist",
+            "wr": 57.7,
+            "games": 840
+          },
+          {
+            "name": "Astute Terraformer",
+            "wr": 57.6,
+            "games": 839
+          },
+          {
+            "name": "Eject the Warp Core",
+            "wr": 57.4,
+            "games": 697
+          },
+          {
+            "name": "Cantankerous Captain",
+            "wr": 56.6,
+            "games": 924
+          },
+          {
+            "name": "Pattern Buffer Preservation",
+            "wr": 56.6,
+            "games": 622
           },
           {
             "name": "Cold-Blooded Crew",
             "wr": 56.5,
-            "games": 731
+            "games": 552
           },
           {
-            "name": "Perils of the Past",
-            "wr": 56.5,
-            "games": 558
-          },
-          {
-            "name": "Astute Terraformer",
-            "wr": 56.2,
-            "games": 953
-          },
-          {
-            "name": "Malfunctioning Holodeck",
+            "name": "Fugitive Listener",
             "wr": 56.0,
-            "games": 659
+            "games": 716
           },
           {
-            "name": "Silicate Surveyor",
-            "wr": 55.9,
-            "games": 538
+            "name": "He's Dead, Jim",
+            "wr": 55.7,
+            "games": 715
           },
           {
-            "name": "Unexplored Territory",
-            "wr": 55.5,
-            "games": 780
+            "name": "Xindi Surveyors",
+            "wr": 55.4,
+            "games": 543
           },
           {
-            "name": "Plasma Cascade",
-            "wr": 55.2,
-            "games": 890
-          },
-          {
-            "name": "Class-F Shuttlecraft",
-            "wr": 55.2,
-            "games": 560
+            "name": "Tenacious Drone",
+            "wr": 55.3,
+            "games": 546
           },
           {
             "name": "Cybernetic Specialist",
-            "wr": 55.1,
-            "games": 608
+            "wr": 55.2,
+            "games": 581
           },
           {
-            "name": "Starfleet Spanner Jockey",
+            "name": "Unexplored Territory",
             "wr": 55.0,
-            "games": 505
+            "games": 629
           },
           {
-            "name": "Planetary Bombardment",
-            "wr": 54.8,
-            "games": 1001
-          },
-          {
-            "name": "Cantankerous Captain",
-            "wr": 54.5,
-            "games": 969
-          },
-          {
-            "name": "Savvy Profiteer",
-            "wr": 54.3,
-            "games": 661
-          },
-          {
-            "name": "Oberth-Class Starship",
-            "wr": 54.2,
-            "games": 517
+            "name": "Silicate Surveyor",
+            "wr": 54.9,
+            "games": 541
           }
         ],
         "BR": [
           {
-            "name": "Moopsy",
-            "wr": 60.9,
-            "games": 872
-          },
-          {
-            "name": "First Contact",
-            "wr": 60.4,
-            "games": 536
-          },
-          {
-            "name": "Common Goal",
-            "wr": 60.2,
-            "games": 1141
-          },
-          {
-            "name": "Xindi Surveyors",
-            "wr": 59.9,
-            "games": 543
-          },
-          {
-            "name": "Temporal Conqueror",
-            "wr": 59.8,
-            "games": 995
-          },
-          {
-            "name": "Xenobotanist",
-            "wr": 59.7,
-            "games": 978
-          },
-          {
-            "name": "Pattern Buffer Preservation",
-            "wr": 59.5,
-            "games": 817
-          },
-          {
-            "name": "He's Dead, Jim",
-            "wr": 58.1,
-            "games": 879
-          },
-          {
-            "name": "Interstellar Effigy",
-            "wr": 57.9,
-            "games": 1017
-          },
-          {
-            "name": "Planetary Patrol",
-            "wr": 57.3,
-            "games": 879
-          },
-          {
-            "name": "Eject the Warp Core",
-            "wr": 57.1,
-            "games": 891
-          },
-          {
-            "name": "Consider the Prime Directive",
-            "wr": 57.1,
-            "games": 637
+            "name": "Dominion Assault Force",
+            "wr": 62.2,
+            "games": 649
           },
           {
             "name": "Make It So",
-            "wr": 57.0,
+            "wr": 62.0,
+            "games": 631
+          },
+          {
+            "name": "Starfleet Spanner Jockey",
+            "wr": 60.4,
+            "games": 507
+          },
+          {
+            "name": "Consider the Prime Directive",
+            "wr": 60.2,
+            "games": 590
+          },
+          {
+            "name": "Malfunctioning Holodeck",
+            "wr": 58.9,
+            "games": 593
+          },
+          {
+            "name": "Moopsy",
+            "wr": 58.8,
+            "games": 816
+          },
+          {
+            "name": "Plasma Cascade",
+            "wr": 58.6,
+            "games": 916
+          },
+          {
+            "name": "Savvy Profiteer",
+            "wr": 58.6,
+            "games": 625
+          },
+          {
+            "name": "Common Goal",
+            "wr": 58.5,
+            "games": 962
+          },
+          {
+            "name": "Interstellar Effigy",
+            "wr": 58.4,
             "games": 810
           },
           {
-            "name": "Dominion Assault Force",
-            "wr": 57.0,
-            "games": 703
+            "name": "Temporal Conqueror",
+            "wr": 58.3,
+            "games": 839
           },
           {
-            "name": "Tenacious Drone",
-            "wr": 56.9,
-            "games": 561
+            "name": "Planetary Patrol",
+            "wr": 58.2,
+            "games": 902
           },
           {
-            "name": "Fugitive Listener",
-            "wr": 56.7,
-            "games": 836
+            "name": "Boarding Action",
+            "wr": 58.2,
+            "games": 850
+          },
+          {
+            "name": "Planetary Bombardment",
+            "wr": 57.9,
+            "games": 748
+          },
+          {
+            "name": "Genesis Effect",
+            "wr": 57.8,
+            "games": 580
+          },
+          {
+            "name": "Xenobotanist",
+            "wr": 57.7,
+            "games": 840
+          },
+          {
+            "name": "Astute Terraformer",
+            "wr": 57.6,
+            "games": 839
+          },
+          {
+            "name": "Eject the Warp Core",
+            "wr": 57.4,
+            "games": 697
+          },
+          {
+            "name": "Cantankerous Captain",
+            "wr": 56.6,
+            "games": 924
+          },
+          {
+            "name": "Pattern Buffer Preservation",
+            "wr": 56.6,
+            "games": 622
           },
           {
             "name": "Cold-Blooded Crew",
             "wr": 56.5,
-            "games": 731
+            "games": 552
           },
           {
-            "name": "Perils of the Past",
-            "wr": 56.5,
-            "games": 558
-          },
-          {
-            "name": "Astute Terraformer",
-            "wr": 56.2,
-            "games": 953
-          },
-          {
-            "name": "Malfunctioning Holodeck",
+            "name": "Fugitive Listener",
             "wr": 56.0,
-            "games": 659
+            "games": 716
           },
           {
-            "name": "Silicate Surveyor",
-            "wr": 55.9,
-            "games": 538
+            "name": "He's Dead, Jim",
+            "wr": 55.7,
+            "games": 715
           },
           {
-            "name": "Unexplored Territory",
-            "wr": 55.5,
-            "games": 780
+            "name": "Xindi Surveyors",
+            "wr": 55.4,
+            "games": 543
           },
           {
-            "name": "Plasma Cascade",
-            "wr": 55.2,
-            "games": 890
-          },
-          {
-            "name": "Class-F Shuttlecraft",
-            "wr": 55.2,
-            "games": 560
+            "name": "Tenacious Drone",
+            "wr": 55.3,
+            "games": 546
           },
           {
             "name": "Cybernetic Specialist",
-            "wr": 55.1,
-            "games": 608
+            "wr": 55.2,
+            "games": 581
           },
           {
-            "name": "Starfleet Spanner Jockey",
+            "name": "Unexplored Territory",
             "wr": 55.0,
-            "games": 505
+            "games": 629
           },
           {
-            "name": "Planetary Bombardment",
-            "wr": 54.8,
-            "games": 1001
-          },
-          {
-            "name": "Cantankerous Captain",
-            "wr": 54.5,
-            "games": 969
-          },
-          {
-            "name": "Savvy Profiteer",
-            "wr": 54.3,
-            "games": 661
-          },
-          {
-            "name": "Oberth-Class Starship",
-            "wr": 54.2,
-            "games": 517
+            "name": "Silicate Surveyor",
+            "wr": 54.9,
+            "games": 541
           }
         ],
         "RG": [
           {
-            "name": "Moopsy",
-            "wr": 60.9,
-            "games": 872
-          },
-          {
-            "name": "First Contact",
-            "wr": 60.4,
-            "games": 536
-          },
-          {
-            "name": "Common Goal",
-            "wr": 60.2,
-            "games": 1141
-          },
-          {
-            "name": "Xindi Surveyors",
-            "wr": 59.9,
-            "games": 543
-          },
-          {
-            "name": "Temporal Conqueror",
-            "wr": 59.8,
-            "games": 995
-          },
-          {
-            "name": "Xenobotanist",
-            "wr": 59.7,
-            "games": 978
-          },
-          {
-            "name": "Pattern Buffer Preservation",
-            "wr": 59.5,
-            "games": 817
-          },
-          {
-            "name": "He's Dead, Jim",
-            "wr": 58.1,
-            "games": 879
-          },
-          {
-            "name": "Interstellar Effigy",
-            "wr": 57.9,
-            "games": 1017
-          },
-          {
-            "name": "Planetary Patrol",
-            "wr": 57.3,
-            "games": 879
-          },
-          {
-            "name": "Eject the Warp Core",
-            "wr": 57.1,
-            "games": 891
-          },
-          {
-            "name": "Consider the Prime Directive",
-            "wr": 57.1,
-            "games": 637
+            "name": "Dominion Assault Force",
+            "wr": 62.2,
+            "games": 649
           },
           {
             "name": "Make It So",
-            "wr": 57.0,
+            "wr": 62.0,
+            "games": 631
+          },
+          {
+            "name": "Starfleet Spanner Jockey",
+            "wr": 60.4,
+            "games": 507
+          },
+          {
+            "name": "Consider the Prime Directive",
+            "wr": 60.2,
+            "games": 590
+          },
+          {
+            "name": "Malfunctioning Holodeck",
+            "wr": 58.9,
+            "games": 593
+          },
+          {
+            "name": "Moopsy",
+            "wr": 58.8,
+            "games": 816
+          },
+          {
+            "name": "Plasma Cascade",
+            "wr": 58.6,
+            "games": 916
+          },
+          {
+            "name": "Savvy Profiteer",
+            "wr": 58.6,
+            "games": 625
+          },
+          {
+            "name": "Common Goal",
+            "wr": 58.5,
+            "games": 962
+          },
+          {
+            "name": "Interstellar Effigy",
+            "wr": 58.4,
             "games": 810
           },
           {
-            "name": "Dominion Assault Force",
-            "wr": 57.0,
-            "games": 703
+            "name": "Temporal Conqueror",
+            "wr": 58.3,
+            "games": 839
           },
           {
-            "name": "Tenacious Drone",
-            "wr": 56.9,
-            "games": 561
+            "name": "Planetary Patrol",
+            "wr": 58.2,
+            "games": 902
           },
           {
-            "name": "Fugitive Listener",
-            "wr": 56.7,
-            "games": 836
+            "name": "Boarding Action",
+            "wr": 58.2,
+            "games": 850
+          },
+          {
+            "name": "Planetary Bombardment",
+            "wr": 57.9,
+            "games": 748
+          },
+          {
+            "name": "Genesis Effect",
+            "wr": 57.8,
+            "games": 580
+          },
+          {
+            "name": "Xenobotanist",
+            "wr": 57.7,
+            "games": 840
+          },
+          {
+            "name": "Astute Terraformer",
+            "wr": 57.6,
+            "games": 839
+          },
+          {
+            "name": "Eject the Warp Core",
+            "wr": 57.4,
+            "games": 697
+          },
+          {
+            "name": "Cantankerous Captain",
+            "wr": 56.6,
+            "games": 924
+          },
+          {
+            "name": "Pattern Buffer Preservation",
+            "wr": 56.6,
+            "games": 622
           },
           {
             "name": "Cold-Blooded Crew",
             "wr": 56.5,
-            "games": 731
+            "games": 552
           },
           {
-            "name": "Perils of the Past",
-            "wr": 56.5,
-            "games": 558
-          },
-          {
-            "name": "Astute Terraformer",
-            "wr": 56.2,
-            "games": 953
-          },
-          {
-            "name": "Malfunctioning Holodeck",
+            "name": "Fugitive Listener",
             "wr": 56.0,
-            "games": 659
+            "games": 716
           },
           {
-            "name": "Silicate Surveyor",
-            "wr": 55.9,
-            "games": 538
+            "name": "He's Dead, Jim",
+            "wr": 55.7,
+            "games": 715
           },
           {
-            "name": "Unexplored Territory",
-            "wr": 55.5,
-            "games": 780
+            "name": "Xindi Surveyors",
+            "wr": 55.4,
+            "games": 543
           },
           {
-            "name": "Plasma Cascade",
-            "wr": 55.2,
-            "games": 890
-          },
-          {
-            "name": "Class-F Shuttlecraft",
-            "wr": 55.2,
-            "games": 560
+            "name": "Tenacious Drone",
+            "wr": 55.3,
+            "games": 546
           },
           {
             "name": "Cybernetic Specialist",
-            "wr": 55.1,
-            "games": 608
+            "wr": 55.2,
+            "games": 581
           },
           {
-            "name": "Starfleet Spanner Jockey",
+            "name": "Unexplored Territory",
             "wr": 55.0,
-            "games": 505
+            "games": 629
           },
           {
-            "name": "Planetary Bombardment",
-            "wr": 54.8,
-            "games": 1001
-          },
-          {
-            "name": "Cantankerous Captain",
-            "wr": 54.5,
-            "games": 969
-          },
-          {
-            "name": "Savvy Profiteer",
-            "wr": 54.3,
-            "games": 661
-          },
-          {
-            "name": "Oberth-Class Starship",
-            "wr": 54.2,
-            "games": 517
+            "name": "Silicate Surveyor",
+            "wr": 54.9,
+            "games": 541
           }
         ],
         "GW": [
           {
-            "name": "Moopsy",
-            "wr": 60.9,
-            "games": 872
-          },
-          {
-            "name": "First Contact",
-            "wr": 60.4,
-            "games": 536
-          },
-          {
-            "name": "Common Goal",
-            "wr": 60.2,
-            "games": 1141
-          },
-          {
-            "name": "Xindi Surveyors",
-            "wr": 59.9,
-            "games": 543
-          },
-          {
-            "name": "Temporal Conqueror",
-            "wr": 59.8,
-            "games": 995
-          },
-          {
-            "name": "Xenobotanist",
-            "wr": 59.7,
-            "games": 978
-          },
-          {
-            "name": "Pattern Buffer Preservation",
-            "wr": 59.5,
-            "games": 817
-          },
-          {
-            "name": "He's Dead, Jim",
-            "wr": 58.1,
-            "games": 879
-          },
-          {
-            "name": "Interstellar Effigy",
-            "wr": 57.9,
-            "games": 1017
-          },
-          {
-            "name": "Planetary Patrol",
-            "wr": 57.3,
-            "games": 879
-          },
-          {
-            "name": "Eject the Warp Core",
-            "wr": 57.1,
-            "games": 891
-          },
-          {
-            "name": "Consider the Prime Directive",
-            "wr": 57.1,
-            "games": 637
+            "name": "Dominion Assault Force",
+            "wr": 62.2,
+            "games": 649
           },
           {
             "name": "Make It So",
-            "wr": 57.0,
+            "wr": 62.0,
+            "games": 631
+          },
+          {
+            "name": "Starfleet Spanner Jockey",
+            "wr": 60.4,
+            "games": 507
+          },
+          {
+            "name": "Consider the Prime Directive",
+            "wr": 60.2,
+            "games": 590
+          },
+          {
+            "name": "Malfunctioning Holodeck",
+            "wr": 58.9,
+            "games": 593
+          },
+          {
+            "name": "Moopsy",
+            "wr": 58.8,
+            "games": 816
+          },
+          {
+            "name": "Plasma Cascade",
+            "wr": 58.6,
+            "games": 916
+          },
+          {
+            "name": "Savvy Profiteer",
+            "wr": 58.6,
+            "games": 625
+          },
+          {
+            "name": "Common Goal",
+            "wr": 58.5,
+            "games": 962
+          },
+          {
+            "name": "Interstellar Effigy",
+            "wr": 58.4,
             "games": 810
           },
           {
-            "name": "Dominion Assault Force",
-            "wr": 57.0,
-            "games": 703
+            "name": "Temporal Conqueror",
+            "wr": 58.3,
+            "games": 839
           },
           {
-            "name": "Tenacious Drone",
-            "wr": 56.9,
-            "games": 561
+            "name": "Planetary Patrol",
+            "wr": 58.2,
+            "games": 902
           },
           {
-            "name": "Fugitive Listener",
-            "wr": 56.7,
-            "games": 836
+            "name": "Boarding Action",
+            "wr": 58.2,
+            "games": 850
+          },
+          {
+            "name": "Planetary Bombardment",
+            "wr": 57.9,
+            "games": 748
+          },
+          {
+            "name": "Genesis Effect",
+            "wr": 57.8,
+            "games": 580
+          },
+          {
+            "name": "Xenobotanist",
+            "wr": 57.7,
+            "games": 840
+          },
+          {
+            "name": "Astute Terraformer",
+            "wr": 57.6,
+            "games": 839
+          },
+          {
+            "name": "Eject the Warp Core",
+            "wr": 57.4,
+            "games": 697
+          },
+          {
+            "name": "Cantankerous Captain",
+            "wr": 56.6,
+            "games": 924
+          },
+          {
+            "name": "Pattern Buffer Preservation",
+            "wr": 56.6,
+            "games": 622
           },
           {
             "name": "Cold-Blooded Crew",
             "wr": 56.5,
-            "games": 731
+            "games": 552
           },
           {
-            "name": "Perils of the Past",
-            "wr": 56.5,
-            "games": 558
-          },
-          {
-            "name": "Astute Terraformer",
-            "wr": 56.2,
-            "games": 953
-          },
-          {
-            "name": "Malfunctioning Holodeck",
+            "name": "Fugitive Listener",
             "wr": 56.0,
-            "games": 659
+            "games": 716
           },
           {
-            "name": "Silicate Surveyor",
-            "wr": 55.9,
-            "games": 538
+            "name": "He's Dead, Jim",
+            "wr": 55.7,
+            "games": 715
           },
           {
-            "name": "Unexplored Territory",
-            "wr": 55.5,
-            "games": 780
+            "name": "Xindi Surveyors",
+            "wr": 55.4,
+            "games": 543
           },
           {
-            "name": "Plasma Cascade",
-            "wr": 55.2,
-            "games": 890
-          },
-          {
-            "name": "Class-F Shuttlecraft",
-            "wr": 55.2,
-            "games": 560
+            "name": "Tenacious Drone",
+            "wr": 55.3,
+            "games": 546
           },
           {
             "name": "Cybernetic Specialist",
-            "wr": 55.1,
-            "games": 608
+            "wr": 55.2,
+            "games": 581
           },
           {
-            "name": "Starfleet Spanner Jockey",
+            "name": "Unexplored Territory",
             "wr": 55.0,
-            "games": 505
+            "games": 629
           },
           {
-            "name": "Planetary Bombardment",
-            "wr": 54.8,
-            "games": 1001
-          },
-          {
-            "name": "Cantankerous Captain",
-            "wr": 54.5,
-            "games": 969
-          },
-          {
-            "name": "Savvy Profiteer",
-            "wr": 54.3,
-            "games": 661
-          },
-          {
-            "name": "Oberth-Class Starship",
-            "wr": 54.2,
-            "games": 517
+            "name": "Silicate Surveyor",
+            "wr": 54.9,
+            "games": 541
           }
         ],
         "WB": [
           {
-            "name": "Moopsy",
-            "wr": 60.9,
-            "games": 872
-          },
-          {
-            "name": "First Contact",
-            "wr": 60.4,
-            "games": 536
-          },
-          {
-            "name": "Common Goal",
-            "wr": 60.2,
-            "games": 1141
-          },
-          {
-            "name": "Xindi Surveyors",
-            "wr": 59.9,
-            "games": 543
-          },
-          {
-            "name": "Temporal Conqueror",
-            "wr": 59.8,
-            "games": 995
-          },
-          {
-            "name": "Xenobotanist",
-            "wr": 59.7,
-            "games": 978
-          },
-          {
-            "name": "Pattern Buffer Preservation",
-            "wr": 59.5,
-            "games": 817
-          },
-          {
-            "name": "He's Dead, Jim",
-            "wr": 58.1,
-            "games": 879
-          },
-          {
-            "name": "Interstellar Effigy",
-            "wr": 57.9,
-            "games": 1017
-          },
-          {
-            "name": "Planetary Patrol",
-            "wr": 57.3,
-            "games": 879
-          },
-          {
-            "name": "Eject the Warp Core",
-            "wr": 57.1,
-            "games": 891
-          },
-          {
-            "name": "Consider the Prime Directive",
-            "wr": 57.1,
-            "games": 637
+            "name": "Dominion Assault Force",
+            "wr": 62.2,
+            "games": 649
           },
           {
             "name": "Make It So",
-            "wr": 57.0,
+            "wr": 62.0,
+            "games": 631
+          },
+          {
+            "name": "Starfleet Spanner Jockey",
+            "wr": 60.4,
+            "games": 507
+          },
+          {
+            "name": "Consider the Prime Directive",
+            "wr": 60.2,
+            "games": 590
+          },
+          {
+            "name": "Malfunctioning Holodeck",
+            "wr": 58.9,
+            "games": 593
+          },
+          {
+            "name": "Moopsy",
+            "wr": 58.8,
+            "games": 816
+          },
+          {
+            "name": "Plasma Cascade",
+            "wr": 58.6,
+            "games": 916
+          },
+          {
+            "name": "Savvy Profiteer",
+            "wr": 58.6,
+            "games": 625
+          },
+          {
+            "name": "Common Goal",
+            "wr": 58.5,
+            "games": 962
+          },
+          {
+            "name": "Interstellar Effigy",
+            "wr": 58.4,
             "games": 810
           },
           {
-            "name": "Dominion Assault Force",
-            "wr": 57.0,
-            "games": 703
+            "name": "Temporal Conqueror",
+            "wr": 58.3,
+            "games": 839
           },
           {
-            "name": "Tenacious Drone",
-            "wr": 56.9,
-            "games": 561
+            "name": "Planetary Patrol",
+            "wr": 58.2,
+            "games": 902
           },
           {
-            "name": "Fugitive Listener",
-            "wr": 56.7,
-            "games": 836
+            "name": "Boarding Action",
+            "wr": 58.2,
+            "games": 850
+          },
+          {
+            "name": "Planetary Bombardment",
+            "wr": 57.9,
+            "games": 748
+          },
+          {
+            "name": "Genesis Effect",
+            "wr": 57.8,
+            "games": 580
+          },
+          {
+            "name": "Xenobotanist",
+            "wr": 57.7,
+            "games": 840
+          },
+          {
+            "name": "Astute Terraformer",
+            "wr": 57.6,
+            "games": 839
+          },
+          {
+            "name": "Eject the Warp Core",
+            "wr": 57.4,
+            "games": 697
+          },
+          {
+            "name": "Cantankerous Captain",
+            "wr": 56.6,
+            "games": 924
+          },
+          {
+            "name": "Pattern Buffer Preservation",
+            "wr": 56.6,
+            "games": 622
           },
           {
             "name": "Cold-Blooded Crew",
             "wr": 56.5,
-            "games": 731
+            "games": 552
           },
           {
-            "name": "Perils of the Past",
-            "wr": 56.5,
-            "games": 558
-          },
-          {
-            "name": "Astute Terraformer",
-            "wr": 56.2,
-            "games": 953
-          },
-          {
-            "name": "Malfunctioning Holodeck",
+            "name": "Fugitive Listener",
             "wr": 56.0,
-            "games": 659
+            "games": 716
           },
           {
-            "name": "Silicate Surveyor",
-            "wr": 55.9,
-            "games": 538
+            "name": "He's Dead, Jim",
+            "wr": 55.7,
+            "games": 715
           },
           {
-            "name": "Unexplored Territory",
-            "wr": 55.5,
-            "games": 780
+            "name": "Xindi Surveyors",
+            "wr": 55.4,
+            "games": 543
           },
           {
-            "name": "Plasma Cascade",
-            "wr": 55.2,
-            "games": 890
-          },
-          {
-            "name": "Class-F Shuttlecraft",
-            "wr": 55.2,
-            "games": 560
+            "name": "Tenacious Drone",
+            "wr": 55.3,
+            "games": 546
           },
           {
             "name": "Cybernetic Specialist",
-            "wr": 55.1,
-            "games": 608
+            "wr": 55.2,
+            "games": 581
           },
           {
-            "name": "Starfleet Spanner Jockey",
+            "name": "Unexplored Territory",
             "wr": 55.0,
-            "games": 505
+            "games": 629
           },
           {
-            "name": "Planetary Bombardment",
-            "wr": 54.8,
-            "games": 1001
-          },
-          {
-            "name": "Cantankerous Captain",
-            "wr": 54.5,
-            "games": 969
-          },
-          {
-            "name": "Savvy Profiteer",
-            "wr": 54.3,
-            "games": 661
-          },
-          {
-            "name": "Oberth-Class Starship",
-            "wr": 54.2,
-            "games": 517
+            "name": "Silicate Surveyor",
+            "wr": 54.9,
+            "games": 541
           }
         ],
         "BG": [
           {
-            "name": "Moopsy",
-            "wr": 60.9,
-            "games": 872
-          },
-          {
-            "name": "First Contact",
-            "wr": 60.4,
-            "games": 536
-          },
-          {
-            "name": "Common Goal",
-            "wr": 60.2,
-            "games": 1141
-          },
-          {
-            "name": "Xindi Surveyors",
-            "wr": 59.9,
-            "games": 543
-          },
-          {
-            "name": "Temporal Conqueror",
-            "wr": 59.8,
-            "games": 995
-          },
-          {
-            "name": "Xenobotanist",
-            "wr": 59.7,
-            "games": 978
-          },
-          {
-            "name": "Pattern Buffer Preservation",
-            "wr": 59.5,
-            "games": 817
-          },
-          {
-            "name": "He's Dead, Jim",
-            "wr": 58.1,
-            "games": 879
-          },
-          {
-            "name": "Interstellar Effigy",
-            "wr": 57.9,
-            "games": 1017
-          },
-          {
-            "name": "Planetary Patrol",
-            "wr": 57.3,
-            "games": 879
-          },
-          {
-            "name": "Eject the Warp Core",
-            "wr": 57.1,
-            "games": 891
-          },
-          {
-            "name": "Consider the Prime Directive",
-            "wr": 57.1,
-            "games": 637
+            "name": "Dominion Assault Force",
+            "wr": 62.2,
+            "games": 649
           },
           {
             "name": "Make It So",
-            "wr": 57.0,
+            "wr": 62.0,
+            "games": 631
+          },
+          {
+            "name": "Starfleet Spanner Jockey",
+            "wr": 60.4,
+            "games": 507
+          },
+          {
+            "name": "Consider the Prime Directive",
+            "wr": 60.2,
+            "games": 590
+          },
+          {
+            "name": "Malfunctioning Holodeck",
+            "wr": 58.9,
+            "games": 593
+          },
+          {
+            "name": "Moopsy",
+            "wr": 58.8,
+            "games": 816
+          },
+          {
+            "name": "Plasma Cascade",
+            "wr": 58.6,
+            "games": 916
+          },
+          {
+            "name": "Savvy Profiteer",
+            "wr": 58.6,
+            "games": 625
+          },
+          {
+            "name": "Common Goal",
+            "wr": 58.5,
+            "games": 962
+          },
+          {
+            "name": "Interstellar Effigy",
+            "wr": 58.4,
             "games": 810
           },
           {
-            "name": "Dominion Assault Force",
-            "wr": 57.0,
-            "games": 703
+            "name": "Temporal Conqueror",
+            "wr": 58.3,
+            "games": 839
           },
           {
-            "name": "Tenacious Drone",
-            "wr": 56.9,
-            "games": 561
+            "name": "Planetary Patrol",
+            "wr": 58.2,
+            "games": 902
           },
           {
-            "name": "Fugitive Listener",
-            "wr": 56.7,
-            "games": 836
+            "name": "Boarding Action",
+            "wr": 58.2,
+            "games": 850
+          },
+          {
+            "name": "Planetary Bombardment",
+            "wr": 57.9,
+            "games": 748
+          },
+          {
+            "name": "Genesis Effect",
+            "wr": 57.8,
+            "games": 580
+          },
+          {
+            "name": "Xenobotanist",
+            "wr": 57.7,
+            "games": 840
+          },
+          {
+            "name": "Astute Terraformer",
+            "wr": 57.6,
+            "games": 839
+          },
+          {
+            "name": "Eject the Warp Core",
+            "wr": 57.4,
+            "games": 697
+          },
+          {
+            "name": "Cantankerous Captain",
+            "wr": 56.6,
+            "games": 924
+          },
+          {
+            "name": "Pattern Buffer Preservation",
+            "wr": 56.6,
+            "games": 622
           },
           {
             "name": "Cold-Blooded Crew",
             "wr": 56.5,
-            "games": 731
+            "games": 552
           },
           {
-            "name": "Perils of the Past",
-            "wr": 56.5,
-            "games": 558
-          },
-          {
-            "name": "Astute Terraformer",
-            "wr": 56.2,
-            "games": 953
-          },
-          {
-            "name": "Malfunctioning Holodeck",
+            "name": "Fugitive Listener",
             "wr": 56.0,
-            "games": 659
+            "games": 716
           },
           {
-            "name": "Silicate Surveyor",
-            "wr": 55.9,
-            "games": 538
+            "name": "He's Dead, Jim",
+            "wr": 55.7,
+            "games": 715
           },
           {
-            "name": "Unexplored Territory",
-            "wr": 55.5,
-            "games": 780
+            "name": "Xindi Surveyors",
+            "wr": 55.4,
+            "games": 543
           },
           {
-            "name": "Plasma Cascade",
-            "wr": 55.2,
-            "games": 890
-          },
-          {
-            "name": "Class-F Shuttlecraft",
-            "wr": 55.2,
-            "games": 560
+            "name": "Tenacious Drone",
+            "wr": 55.3,
+            "games": 546
           },
           {
             "name": "Cybernetic Specialist",
-            "wr": 55.1,
-            "games": 608
+            "wr": 55.2,
+            "games": 581
           },
           {
-            "name": "Starfleet Spanner Jockey",
+            "name": "Unexplored Territory",
             "wr": 55.0,
-            "games": 505
+            "games": 629
           },
           {
-            "name": "Planetary Bombardment",
-            "wr": 54.8,
-            "games": 1001
-          },
-          {
-            "name": "Cantankerous Captain",
-            "wr": 54.5,
-            "games": 969
-          },
-          {
-            "name": "Savvy Profiteer",
-            "wr": 54.3,
-            "games": 661
-          },
-          {
-            "name": "Oberth-Class Starship",
-            "wr": 54.2,
-            "games": 517
+            "name": "Silicate Surveyor",
+            "wr": 54.9,
+            "games": 541
           }
         ],
         "GU": [
           {
-            "name": "Moopsy",
-            "wr": 60.9,
-            "games": 872
-          },
-          {
-            "name": "First Contact",
-            "wr": 60.4,
-            "games": 536
-          },
-          {
-            "name": "Common Goal",
-            "wr": 60.2,
-            "games": 1141
-          },
-          {
-            "name": "Xindi Surveyors",
-            "wr": 59.9,
-            "games": 543
-          },
-          {
-            "name": "Temporal Conqueror",
-            "wr": 59.8,
-            "games": 995
-          },
-          {
-            "name": "Xenobotanist",
-            "wr": 59.7,
-            "games": 978
-          },
-          {
-            "name": "Pattern Buffer Preservation",
-            "wr": 59.5,
-            "games": 817
-          },
-          {
-            "name": "He's Dead, Jim",
-            "wr": 58.1,
-            "games": 879
-          },
-          {
-            "name": "Interstellar Effigy",
-            "wr": 57.9,
-            "games": 1017
-          },
-          {
-            "name": "Planetary Patrol",
-            "wr": 57.3,
-            "games": 879
-          },
-          {
-            "name": "Eject the Warp Core",
-            "wr": 57.1,
-            "games": 891
-          },
-          {
-            "name": "Consider the Prime Directive",
-            "wr": 57.1,
-            "games": 637
+            "name": "Dominion Assault Force",
+            "wr": 62.2,
+            "games": 649
           },
           {
             "name": "Make It So",
-            "wr": 57.0,
+            "wr": 62.0,
+            "games": 631
+          },
+          {
+            "name": "Starfleet Spanner Jockey",
+            "wr": 60.4,
+            "games": 507
+          },
+          {
+            "name": "Consider the Prime Directive",
+            "wr": 60.2,
+            "games": 590
+          },
+          {
+            "name": "Malfunctioning Holodeck",
+            "wr": 58.9,
+            "games": 593
+          },
+          {
+            "name": "Moopsy",
+            "wr": 58.8,
+            "games": 816
+          },
+          {
+            "name": "Plasma Cascade",
+            "wr": 58.6,
+            "games": 916
+          },
+          {
+            "name": "Savvy Profiteer",
+            "wr": 58.6,
+            "games": 625
+          },
+          {
+            "name": "Common Goal",
+            "wr": 58.5,
+            "games": 962
+          },
+          {
+            "name": "Interstellar Effigy",
+            "wr": 58.4,
             "games": 810
           },
           {
-            "name": "Dominion Assault Force",
-            "wr": 57.0,
-            "games": 703
+            "name": "Temporal Conqueror",
+            "wr": 58.3,
+            "games": 839
           },
           {
-            "name": "Tenacious Drone",
-            "wr": 56.9,
-            "games": 561
+            "name": "Planetary Patrol",
+            "wr": 58.2,
+            "games": 902
           },
           {
-            "name": "Fugitive Listener",
-            "wr": 56.7,
-            "games": 836
+            "name": "Boarding Action",
+            "wr": 58.2,
+            "games": 850
+          },
+          {
+            "name": "Planetary Bombardment",
+            "wr": 57.9,
+            "games": 748
+          },
+          {
+            "name": "Genesis Effect",
+            "wr": 57.8,
+            "games": 580
+          },
+          {
+            "name": "Xenobotanist",
+            "wr": 57.7,
+            "games": 840
+          },
+          {
+            "name": "Astute Terraformer",
+            "wr": 57.6,
+            "games": 839
+          },
+          {
+            "name": "Eject the Warp Core",
+            "wr": 57.4,
+            "games": 697
+          },
+          {
+            "name": "Cantankerous Captain",
+            "wr": 56.6,
+            "games": 924
+          },
+          {
+            "name": "Pattern Buffer Preservation",
+            "wr": 56.6,
+            "games": 622
           },
           {
             "name": "Cold-Blooded Crew",
             "wr": 56.5,
-            "games": 731
+            "games": 552
           },
           {
-            "name": "Perils of the Past",
-            "wr": 56.5,
-            "games": 558
-          },
-          {
-            "name": "Astute Terraformer",
-            "wr": 56.2,
-            "games": 953
-          },
-          {
-            "name": "Malfunctioning Holodeck",
+            "name": "Fugitive Listener",
             "wr": 56.0,
-            "games": 659
+            "games": 716
           },
           {
-            "name": "Silicate Surveyor",
-            "wr": 55.9,
-            "games": 538
+            "name": "He's Dead, Jim",
+            "wr": 55.7,
+            "games": 715
           },
           {
-            "name": "Unexplored Territory",
-            "wr": 55.5,
-            "games": 780
+            "name": "Xindi Surveyors",
+            "wr": 55.4,
+            "games": 543
           },
           {
-            "name": "Plasma Cascade",
-            "wr": 55.2,
-            "games": 890
-          },
-          {
-            "name": "Class-F Shuttlecraft",
-            "wr": 55.2,
-            "games": 560
+            "name": "Tenacious Drone",
+            "wr": 55.3,
+            "games": 546
           },
           {
             "name": "Cybernetic Specialist",
-            "wr": 55.1,
-            "games": 608
+            "wr": 55.2,
+            "games": 581
           },
           {
-            "name": "Starfleet Spanner Jockey",
+            "name": "Unexplored Territory",
             "wr": 55.0,
-            "games": 505
+            "games": 629
           },
           {
-            "name": "Planetary Bombardment",
-            "wr": 54.8,
-            "games": 1001
-          },
-          {
-            "name": "Cantankerous Captain",
-            "wr": 54.5,
-            "games": 969
-          },
-          {
-            "name": "Savvy Profiteer",
-            "wr": 54.3,
-            "games": 661
-          },
-          {
-            "name": "Oberth-Class Starship",
-            "wr": 54.2,
-            "games": 517
+            "name": "Silicate Surveyor",
+            "wr": 54.9,
+            "games": 541
           }
         ],
         "UR": [
           {
-            "name": "Moopsy",
-            "wr": 60.9,
-            "games": 872
-          },
-          {
-            "name": "First Contact",
-            "wr": 60.4,
-            "games": 536
-          },
-          {
-            "name": "Common Goal",
-            "wr": 60.2,
-            "games": 1141
-          },
-          {
-            "name": "Xindi Surveyors",
-            "wr": 59.9,
-            "games": 543
-          },
-          {
-            "name": "Temporal Conqueror",
-            "wr": 59.8,
-            "games": 995
-          },
-          {
-            "name": "Xenobotanist",
-            "wr": 59.7,
-            "games": 978
-          },
-          {
-            "name": "Pattern Buffer Preservation",
-            "wr": 59.5,
-            "games": 817
-          },
-          {
-            "name": "He's Dead, Jim",
-            "wr": 58.1,
-            "games": 879
-          },
-          {
-            "name": "Interstellar Effigy",
-            "wr": 57.9,
-            "games": 1017
-          },
-          {
-            "name": "Planetary Patrol",
-            "wr": 57.3,
-            "games": 879
-          },
-          {
-            "name": "Eject the Warp Core",
-            "wr": 57.1,
-            "games": 891
-          },
-          {
-            "name": "Consider the Prime Directive",
-            "wr": 57.1,
-            "games": 637
+            "name": "Dominion Assault Force",
+            "wr": 62.2,
+            "games": 649
           },
           {
             "name": "Make It So",
-            "wr": 57.0,
+            "wr": 62.0,
+            "games": 631
+          },
+          {
+            "name": "Starfleet Spanner Jockey",
+            "wr": 60.4,
+            "games": 507
+          },
+          {
+            "name": "Consider the Prime Directive",
+            "wr": 60.2,
+            "games": 590
+          },
+          {
+            "name": "Malfunctioning Holodeck",
+            "wr": 58.9,
+            "games": 593
+          },
+          {
+            "name": "Moopsy",
+            "wr": 58.8,
+            "games": 816
+          },
+          {
+            "name": "Plasma Cascade",
+            "wr": 58.6,
+            "games": 916
+          },
+          {
+            "name": "Savvy Profiteer",
+            "wr": 58.6,
+            "games": 625
+          },
+          {
+            "name": "Common Goal",
+            "wr": 58.5,
+            "games": 962
+          },
+          {
+            "name": "Interstellar Effigy",
+            "wr": 58.4,
             "games": 810
           },
           {
-            "name": "Dominion Assault Force",
-            "wr": 57.0,
-            "games": 703
+            "name": "Temporal Conqueror",
+            "wr": 58.3,
+            "games": 839
           },
           {
-            "name": "Tenacious Drone",
-            "wr": 56.9,
-            "games": 561
+            "name": "Planetary Patrol",
+            "wr": 58.2,
+            "games": 902
           },
           {
-            "name": "Fugitive Listener",
-            "wr": 56.7,
-            "games": 836
+            "name": "Boarding Action",
+            "wr": 58.2,
+            "games": 850
+          },
+          {
+            "name": "Planetary Bombardment",
+            "wr": 57.9,
+            "games": 748
+          },
+          {
+            "name": "Genesis Effect",
+            "wr": 57.8,
+            "games": 580
+          },
+          {
+            "name": "Xenobotanist",
+            "wr": 57.7,
+            "games": 840
+          },
+          {
+            "name": "Astute Terraformer",
+            "wr": 57.6,
+            "games": 839
+          },
+          {
+            "name": "Eject the Warp Core",
+            "wr": 57.4,
+            "games": 697
+          },
+          {
+            "name": "Cantankerous Captain",
+            "wr": 56.6,
+            "games": 924
+          },
+          {
+            "name": "Pattern Buffer Preservation",
+            "wr": 56.6,
+            "games": 622
           },
           {
             "name": "Cold-Blooded Crew",
             "wr": 56.5,
-            "games": 731
+            "games": 552
           },
           {
-            "name": "Perils of the Past",
-            "wr": 56.5,
-            "games": 558
-          },
-          {
-            "name": "Astute Terraformer",
-            "wr": 56.2,
-            "games": 953
-          },
-          {
-            "name": "Malfunctioning Holodeck",
+            "name": "Fugitive Listener",
             "wr": 56.0,
-            "games": 659
+            "games": 716
           },
           {
-            "name": "Silicate Surveyor",
-            "wr": 55.9,
-            "games": 538
+            "name": "He's Dead, Jim",
+            "wr": 55.7,
+            "games": 715
           },
           {
-            "name": "Unexplored Territory",
-            "wr": 55.5,
-            "games": 780
+            "name": "Xindi Surveyors",
+            "wr": 55.4,
+            "games": 543
           },
           {
-            "name": "Plasma Cascade",
-            "wr": 55.2,
-            "games": 890
-          },
-          {
-            "name": "Class-F Shuttlecraft",
-            "wr": 55.2,
-            "games": 560
+            "name": "Tenacious Drone",
+            "wr": 55.3,
+            "games": 546
           },
           {
             "name": "Cybernetic Specialist",
-            "wr": 55.1,
-            "games": 608
+            "wr": 55.2,
+            "games": 581
           },
           {
-            "name": "Starfleet Spanner Jockey",
+            "name": "Unexplored Territory",
             "wr": 55.0,
-            "games": 505
+            "games": 629
           },
           {
-            "name": "Planetary Bombardment",
-            "wr": 54.8,
-            "games": 1001
-          },
-          {
-            "name": "Cantankerous Captain",
-            "wr": 54.5,
-            "games": 969
-          },
-          {
-            "name": "Savvy Profiteer",
-            "wr": 54.3,
-            "games": 661
-          },
-          {
-            "name": "Oberth-Class Starship",
-            "wr": 54.2,
-            "games": 517
+            "name": "Silicate Surveyor",
+            "wr": 54.9,
+            "games": 541
           }
         ],
         "RW": [
           {
-            "name": "Moopsy",
-            "wr": 60.9,
-            "games": 872
-          },
-          {
-            "name": "First Contact",
-            "wr": 60.4,
-            "games": 536
-          },
-          {
-            "name": "Common Goal",
-            "wr": 60.2,
-            "games": 1141
-          },
-          {
-            "name": "Xindi Surveyors",
-            "wr": 59.9,
-            "games": 543
-          },
-          {
-            "name": "Temporal Conqueror",
-            "wr": 59.8,
-            "games": 995
-          },
-          {
-            "name": "Xenobotanist",
-            "wr": 59.7,
-            "games": 978
-          },
-          {
-            "name": "Pattern Buffer Preservation",
-            "wr": 59.5,
-            "games": 817
-          },
-          {
-            "name": "He's Dead, Jim",
-            "wr": 58.1,
-            "games": 879
-          },
-          {
-            "name": "Interstellar Effigy",
-            "wr": 57.9,
-            "games": 1017
-          },
-          {
-            "name": "Planetary Patrol",
-            "wr": 57.3,
-            "games": 879
-          },
-          {
-            "name": "Eject the Warp Core",
-            "wr": 57.1,
-            "games": 891
-          },
-          {
-            "name": "Consider the Prime Directive",
-            "wr": 57.1,
-            "games": 637
+            "name": "Dominion Assault Force",
+            "wr": 62.2,
+            "games": 649
           },
           {
             "name": "Make It So",
-            "wr": 57.0,
+            "wr": 62.0,
+            "games": 631
+          },
+          {
+            "name": "Starfleet Spanner Jockey",
+            "wr": 60.4,
+            "games": 507
+          },
+          {
+            "name": "Consider the Prime Directive",
+            "wr": 60.2,
+            "games": 590
+          },
+          {
+            "name": "Malfunctioning Holodeck",
+            "wr": 58.9,
+            "games": 593
+          },
+          {
+            "name": "Moopsy",
+            "wr": 58.8,
+            "games": 816
+          },
+          {
+            "name": "Plasma Cascade",
+            "wr": 58.6,
+            "games": 916
+          },
+          {
+            "name": "Savvy Profiteer",
+            "wr": 58.6,
+            "games": 625
+          },
+          {
+            "name": "Common Goal",
+            "wr": 58.5,
+            "games": 962
+          },
+          {
+            "name": "Interstellar Effigy",
+            "wr": 58.4,
             "games": 810
           },
           {
-            "name": "Dominion Assault Force",
-            "wr": 57.0,
-            "games": 703
+            "name": "Temporal Conqueror",
+            "wr": 58.3,
+            "games": 839
           },
           {
-            "name": "Tenacious Drone",
-            "wr": 56.9,
-            "games": 561
+            "name": "Planetary Patrol",
+            "wr": 58.2,
+            "games": 902
           },
           {
-            "name": "Fugitive Listener",
-            "wr": 56.7,
-            "games": 836
+            "name": "Boarding Action",
+            "wr": 58.2,
+            "games": 850
+          },
+          {
+            "name": "Planetary Bombardment",
+            "wr": 57.9,
+            "games": 748
+          },
+          {
+            "name": "Genesis Effect",
+            "wr": 57.8,
+            "games": 580
+          },
+          {
+            "name": "Xenobotanist",
+            "wr": 57.7,
+            "games": 840
+          },
+          {
+            "name": "Astute Terraformer",
+            "wr": 57.6,
+            "games": 839
+          },
+          {
+            "name": "Eject the Warp Core",
+            "wr": 57.4,
+            "games": 697
+          },
+          {
+            "name": "Cantankerous Captain",
+            "wr": 56.6,
+            "games": 924
+          },
+          {
+            "name": "Pattern Buffer Preservation",
+            "wr": 56.6,
+            "games": 622
           },
           {
             "name": "Cold-Blooded Crew",
             "wr": 56.5,
-            "games": 731
+            "games": 552
           },
           {
-            "name": "Perils of the Past",
-            "wr": 56.5,
-            "games": 558
-          },
-          {
-            "name": "Astute Terraformer",
-            "wr": 56.2,
-            "games": 953
-          },
-          {
-            "name": "Malfunctioning Holodeck",
+            "name": "Fugitive Listener",
             "wr": 56.0,
-            "games": 659
+            "games": 716
           },
           {
-            "name": "Silicate Surveyor",
-            "wr": 55.9,
-            "games": 538
+            "name": "He's Dead, Jim",
+            "wr": 55.7,
+            "games": 715
           },
           {
-            "name": "Unexplored Territory",
-            "wr": 55.5,
-            "games": 780
+            "name": "Xindi Surveyors",
+            "wr": 55.4,
+            "games": 543
           },
           {
-            "name": "Plasma Cascade",
-            "wr": 55.2,
-            "games": 890
-          },
-          {
-            "name": "Class-F Shuttlecraft",
-            "wr": 55.2,
-            "games": 560
+            "name": "Tenacious Drone",
+            "wr": 55.3,
+            "games": 546
           },
           {
             "name": "Cybernetic Specialist",
-            "wr": 55.1,
-            "games": 608
+            "wr": 55.2,
+            "games": 581
           },
           {
-            "name": "Starfleet Spanner Jockey",
+            "name": "Unexplored Territory",
             "wr": 55.0,
-            "games": 505
+            "games": 629
           },
           {
-            "name": "Planetary Bombardment",
-            "wr": 54.8,
-            "games": 1001
-          },
-          {
-            "name": "Cantankerous Captain",
-            "wr": 54.5,
-            "games": 969
-          },
-          {
-            "name": "Savvy Profiteer",
-            "wr": 54.3,
-            "games": 661
-          },
-          {
-            "name": "Oberth-Class Starship",
-            "wr": 54.2,
-            "games": 517
+            "name": "Silicate Surveyor",
+            "wr": 54.9,
+            "games": 541
           }
         ]
       },
-      "archetypeCardsUpdatedAt": "2026-12-30T09:33:14.153337Z"
+      "archetypeCardsUpdatedAt": "2026-12-31T09:35:56.857514Z"
     },
     "fra": {
       "code": "FRA",
       "name": "リアリティ・フラクチャー",
-      "updatedAt": "2026-12-30T09:32:53.571077Z",
+      "updatedAt": "2026-12-31T09:35:36.344461Z",
       "ranking": [
         {
           "name": "Ajani Unrelenting",
@@ -2283,7 +2183,7 @@
           "wr": 52.9
         }
       ],
-      "archetypesUpdatedAt": "2026-12-30T09:33:14.153337Z",
+      "archetypesUpdatedAt": "2026-12-31T09:35:56.857514Z",
       "archetypeCards": {
         "WU": [
           {
@@ -2356,12 +2256,12 @@
           }
         ]
       },
-      "archetypeCardsUpdatedAt": "2026-12-30T09:33:14.153337Z"
+      "archetypeCardsUpdatedAt": "2026-12-31T09:35:56.857514Z"
     },
     "hob": {
       "code": "HOB",
       "name": "ホビット",
-      "updatedAt": "2026-12-30T09:32:53.571077Z",
+      "updatedAt": "2026-12-31T09:35:36.344461Z",
       "ranking": [
         {
           "name": "Fíli the Pathfinder",
@@ -2736,12 +2636,12 @@
           "wr": 51.4
         }
       ],
-      "archetypesUpdatedAt": "2026-12-30T09:33:14.153337Z"
+      "archetypesUpdatedAt": "2026-12-31T09:35:56.857514Z"
     },
     "msh": {
       "code": "MSH",
       "name": "マーベル・スーパー・ヒーローズ",
-      "updatedAt": "2026-12-30T09:32:53.571077Z",
+      "updatedAt": "2026-12-31T09:35:36.344461Z",
       "ranking": [
         {
           "name": "The Super Hero Civil War",
@@ -3116,12 +3016,12 @@
           "wr": 52.3
         }
       ],
-      "archetypesUpdatedAt": "2026-12-30T09:33:14.153337Z"
+      "archetypesUpdatedAt": "2026-12-31T09:35:56.857514Z"
     },
     "sos": {
       "code": "SOS",
       "name": "ストリクスヘイヴンの秘密",
-      "updatedAt": "2026-12-30T09:32:53.571077Z",
+      "updatedAt": "2026-12-31T09:35:36.344461Z",
       "ranking": [
         {
           "name": "Together as One",
@@ -3496,12 +3396,12 @@
           "wr": 49.9
         }
       ],
-      "archetypesUpdatedAt": "2026-12-30T09:33:14.153337Z"
+      "archetypesUpdatedAt": "2026-12-31T09:35:56.857514Z"
     },
     "tmt": {
       "code": "TMT",
       "name": "ティーンエイジ・ミュータント・ニンジャ・タートルズ",
-      "updatedAt": "2026-12-30T09:32:53.571077Z",
+      "updatedAt": "2026-12-31T09:35:36.344461Z",
       "ranking": [
         {
           "name": "Sally Pride, Lioness Leader",
@@ -3876,7 +3776,7 @@
           "wr": 46.8
         }
       ],
-      "archetypesUpdatedAt": "2026-12-30T09:33:14.153337Z"
+      "archetypesUpdatedAt": "2026-12-31T09:35:56.857514Z"
     }
   }
 }
