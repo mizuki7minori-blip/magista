@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-12-02",
-    "ids": [
-      "e8e88e9a-0097-49ac-8b23-482a3190f21b",
-      "7a0bc265-6b40-48d6-a588-c9624df7d1bc",
-      "1efe485e-6874-4f4c-b981-e10f41670865"
-    ],
-    "en": [
-      "Reckless Imp",
-      "Cruelclaw's Heist",
-      "Kiora, Behemoth Beckoner"
-    ]
-  },
-  {
     "date": "2026-12-04",
     "ids": [
       "a4fa2afe-52fc-4ad0-a694-693cb9c88096",
@@ -387,6 +374,19 @@
       "Demon's Jester",
       "Invoke Justice",
       "Shadow of the Goblin"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "ids": [
+      "5d7eea87-b60f-4ab9-b485-30aadda0cd79",
+      "fbde72f6-a8b2-4864-ad6d-b91aa03d290e",
+      "605dd1b5-8946-4bd0-b31b-e99bf63a1bc4"
+    ],
+    "en": [
+      "Ant-Man's Air Force",
+      "Wall Off",
+      "Rune of Protection: Lands"
     ]
   }
 ]
